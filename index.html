@@ -1,0 +1,3488 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' https://ui-avatars.com data:; media-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me mailto:;" />
+
+    <title>Syed Zeeshaan Ali — High-Fledged Engineering | Custom POS, Zero-Lag Web Apps &amp; Global Scaling</title>
+    <meta name="description" content="Syed Zeeshaan Ali — Entrepreneur &amp; Lead Developer in Hyderabad &amp; Khammam, India. Engineering Custom POS, zero-lag web apps, Smart QR 5-star review engines, and revenue-driven Meta Ads across USA, UK, UAE, Canada &amp; India." />
+    <meta name="keywords" content="Syed Zeeshaan Ali, High-Fledged Engineering, Custom POS Khammam, Zero-Lag Web Apps Hyderabad, Smart QR Review System, Meta Ads ROAS, Enterprise Software USA UK UAE Canada India" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OpenGraph & Twitter Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Syed Zeeshaan Ali — Speed. Systems. Sales." />
+    <meta property="og:description" content="Custom POS software that runs your counter, zero-lag web apps, Smart QR 5-star funnels, and Meta ads built for real revenue across USA, UK, UAE, Canada &amp; India." />
+    <meta property="og:image" content="assets/dev-logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Syed Zeeshaan Ali | High-Fledged Engineering" />
+    <meta name="twitter:description" content="Serving market leaders from Hyderabad &amp; Khammam to USA, UK, UAE &amp; Canada." />
+
+    <!-- Schema.org Structured Data (Global Discovery) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "High-Fledged Engineering & Digital Tech Solutions",
+      "founder": {
+        "@type": "Person",
+        "name": "Syed Zeeshaan Ali",
+        "jobTitle": "Founder & Lead Developer",
+        "email": "mailto:syedzeeshaanali2007@gmail.com",
+        "telephone": "+91-79896-98613",
+        "sameAs": ["https://www.instagram.com/syedzeeshaanali07/"]
+      },
+      "areaServed": ["Hyderabad", "Khammam", "India", "United States", "United Kingdom", "United Arab Emirates", "Canada"],
+      "serviceType": ["Custom Web POS", "Zero-Lag Web Applications", "Smart QR 5-Star Review Systems", "Revenue Meta Ads", "On-Site Operational Audits"]
+    }
+    </script>
+
+    <!-- Fonts: Sora & DM Mono (Matching Krupowies Architectural Typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+
+    <!-- Three.js r128 for 3D Corridor, Walking Cat Mascot & 3D Textured Work Billboards -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <style>
+        /* ==========================================================================
+           KRUPOWIES PAVILION TOKENS (Daylight #eae9e4 -> Obsidian Night #08090b)
+           ========================================================================== */
+        :root {
+            --paper: #eae9e4;
+            --paper-high: #f6f5f1;
+            --haze: #d6d9df;
+
+            --bg: var(--paper);
+            --fg: #08090b;
+            --fg-soft: #4b5059;
+            --fg-faint: #7b818c;
+            --line: #08090b24;
+            --line-strong: #08090b52;
+            --surface: #faf9f6db;
+            --surface-solid: #faf9f6;
+            --mist: #f0f0edcc;
+
+            --blue: #587bff;
+            --accent: #587bff;
+            --warm: #ffc98a;
+            --gold: #c99a24;
+
+            --font-sans: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'DM Mono', monospace;
+
+            --step--1: clamp(0.76rem, 0.74rem + 0.1vw, 0.82rem);
+            --step-0: clamp(0.95rem, 0.91rem + 0.18vw, 1.05rem);
+            --step-1: clamp(1.14rem, 1.04rem + 0.46vw, 1.42rem);
+            --step-2: clamp(1.48rem, 1.18rem + 1.25vw, 2.25rem);
+            --step-3: clamp(2rem, 1.3rem + 2.9vw, 3.85rem);
+            --step-4: clamp(2.45rem, 1rem + 5.8vw, 5.9rem);
+
+            --theme-time: 0.9s;
+            --ease-theme: cubic-bezier(0.65, 0, 0.35, 1);
+            --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        html[data-theme="night"] {
+            --bg: #08090b;
+            --fg: #eae9e4;
+            --fg-soft: #a8adb7;
+            --fg-faint: #767b85;
+            --line: #eae9e429;
+            --line-strong: #eae9e452;
+            --surface: #17191dd6;
+            --surface-solid: #17191d;
+            --mist: #08090bcc;
+            --gold: #d4af37;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: auto;
+            overflow-x: clip;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-sans);
+            font-size: var(--step-0);
+            line-height: 1.58;
+            background-color: var(--bg);
+            color: var(--fg);
+            overflow-x: clip;
+            transition: background-color var(--theme-time) var(--ease-theme),
+                        color var(--theme-time) var(--ease-theme);
+        }
+
+        a { color: inherit; text-decoration: none; }
+        img { display: block; max-width: 100%; }
+
+        /* ==========================================================================
+           FULL-VIEWPORT 3D PAVILION CANVAS (z: 1) & DOM OVERLAY (z: 2)
+           ========================================================================== */
+        #pavilion-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* Top Edge 2px Progress Hairline */
+        .nav__progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, var(--blue), var(--warm));
+            transform-origin: left center;
+            transform: scaleX(var(--progress, 0));
+            z-index: 95;
+            pointer-events: none;
+        }
+
+        /* ==========================================================================
+           FIXED 3-COLUMN NAVIGATION (Matching Krupowies Chrome)
+           ========================================================================== */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 70;
+            padding: 16px clamp(14px, 3vw, 34px);
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            align-items: center;
+            gap: 12px;
+            pointer-events: none;
+        }
+
+        .nav > * { pointer-events: auto; }
+
+        .nav__brand,
+        .nav__pills,
+        .nav__actions {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            backdrop-filter: blur(14px) saturate(1.2);
+            -webkit-backdrop-filter: blur(14px) saturate(1.2);
+            border-radius: 9999px;
+            transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease;
+        }
+
+        .nav__brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 5px 14px 5px 6px;
+            color: var(--fg);
+            min-width: 0;
+        }
+
+        .nav__brackets {
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            letter-spacing: -0.05em;
+            color: var(--blue);
+            font-weight: 500;
+            flex-shrink: 0;
+        }
+
+        .nav__logo {
+            width: 30px;
+            height: 30px;
+            border-radius: 9999px;
+            background: #fff;
+            border: 1px solid var(--line-strong);
+            object-fit: contain;
+            padding: 2px;
+            flex-shrink: 0;
+        }
+
+        .nav__brand-name {
+            font-size: 0.84rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            white-space: nowrap;
+            color: var(--fg);
+        }
+
+        .nav__pills {
+            justify-self: center;
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            padding: 4px;
+        }
+
+        .nav__pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 11px;
+            border-radius: 9999px;
+            font-size: 0.76rem;
+            font-weight: 500;
+            color: var(--fg-soft);
+            transition: background-color 160ms ease, color 160ms ease;
+            white-space: nowrap;
+        }
+
+        .nav__pill span.idx {
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            opacity: 0.68;
+        }
+
+        .nav__pill:hover { color: var(--fg); }
+
+        .nav__pill.is-active {
+            background: var(--fg);
+            color: var(--bg);
+        }
+
+        .nav__actions {
+            justify-self: end;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 5px;
+        }
+
+        .hud-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 11px;
+            border-radius: 9999px;
+            border: none;
+            background: transparent;
+            color: var(--fg);
+            font-family: var(--font-sans);
+            font-size: 0.76rem;
+            font-weight: 500;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background-color 160ms ease, color 160ms ease;
+        }
+
+        .hud-btn:hover { background: rgba(128, 128, 128, 0.12); }
+
+        .hud-btn.is-on {
+            background: var(--blue);
+            color: #ffffff;
+        }
+
+        .nav__status {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 7px 12px;
+            font-size: 0.76rem;
+            font-weight: 500;
+            color: var(--fg);
+            white-space: nowrap;
+        }
+
+        .nav__dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 9999px;
+            background: var(--blue);
+            box-shadow: 0 0 0 0 rgba(88, 123, 255, 0.55);
+            animation: pulseBlue 2.2s infinite;
+        }
+
+        @keyframes pulseBlue {
+            0% { box-shadow: 0 0 0 0 rgba(88, 123, 255, 0.55); }
+            70% { box-shadow: 0 0 0 7px rgba(88, 123, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(88, 123, 255, 0); }
+        }
+
+        .nav__chapters-btn {
+            display: none;
+            background: var(--fg);
+            color: var(--bg);
+            border: 1px solid var(--fg);
+            border-radius: 9999px;
+            padding: 7px 13px;
+            font-family: var(--font-sans);
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+        }
+
+        /* Mobile Chapters Drawer */
+        .chapters-drawer {
+            position: fixed;
+            inset: 0;
+            z-index: 90;
+            background: var(--surface-solid);
+            color: var(--fg);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 32px 24px;
+            gap: 10px;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateY(-12px);
+            transition: opacity 220ms ease, transform 240ms var(--ease-out), visibility 220ms ease;
+            overscroll-behavior: contain;
+        }
+
+        .chapters-drawer.is-open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        .chapters-drawer__link {
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--line);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--fg);
+        }
+
+        .chapters-drawer__link span {
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            color: var(--blue);
+            white-space: nowrap;
+            flex-shrink: 0;
+            margin-left: 12px;
+        }
+
+        @media (max-width: 1120px) {
+            .nav {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 8px;
+                padding: 10px 12px;
+            }
+            .nav__pills,
+            .nav__status { display: none; }
+            .nav__chapters-btn { display: inline-flex; }
+        }
+
+        @media (max-width: 560px) {
+            .nav__brand { padding: 4px 10px 4px 5px; gap: 7px; }
+            .nav__logo { width: 26px; height: 26px; }
+            .nav__brand-name { font-size: 0.75rem; }
+            .nav__brackets,
+            #sound-label { display: none; }
+            .hud-btn { padding: 7px 9px; }
+            .nav__chapters-btn { padding: 6px 11px; font-size: 0.72rem; }
+        }
+
+        /* ==========================================================================
+           RIGHT-EDGE WAYFINDER METER RULER (000 / 208 m)
+           ========================================================================== */
+        .wayfinder {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 45;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 10px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-radius: 16px;
+            padding: 12px 14px;
+            transition: background-color 220ms ease, border-color 220ms ease;
+        }
+
+        .wayfinder__zones {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 5px;
+        }
+
+        .wayfinder__zone {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--fg-faint);
+            cursor: pointer;
+            transition: color 180ms ease;
+        }
+
+        .wayfinder__zone.is-active {
+            color: var(--fg);
+            font-weight: 500;
+        }
+
+        .wayfinder__track {
+            position: relative;
+            width: 1px;
+            height: 196px;
+            background: var(--line-strong);
+            margin-right: 4px;
+        }
+
+        .wayfinder__thumb {
+            position: absolute;
+            right: -3.5px;
+            top: 0;
+            width: 8px;
+            height: 8px;
+            border-radius: 9999px;
+            background: var(--blue);
+            box-shadow: 0 0 12px var(--blue);
+            transform: translateY(0);
+            transition: transform 60ms linear;
+        }
+
+        .wayfinder__meters {
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-variant-numeric: tabular-nums;
+            color: var(--blue);
+        }
+
+        @media (max-width: 1120px) {
+            .wayfinder { display: none; }
+        }
+
+        /* ==========================================================================
+           FLOATING EDITORIAL BEATS & MIST HALOS (No Boxy Borders, Pure Krupowies)
+           ========================================================================== */
+        main {
+            position: relative;
+            z-index: 2;
+            overflow-x: clip;
+        }
+
+        .pavilion-section {
+            position: relative;
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: clamp(80px, 11vh, 140px) clamp(20px, 5vw, 72px);
+        }
+
+        /* 01 Hero Plaza */
+        .hero-plaza {
+            min-height: 100svh;
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 96px clamp(20px, 5vw, 72px) 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        @media (min-width: 1121px) {
+            .pavilion-section,
+            .hero-plaza {
+                padding-right: 204px;
+            }
+        }
+
+        .hero-top {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .hero-title {
+            font-size: var(--step-4);
+            font-weight: 800;
+            line-height: 0.96;
+            letter-spacing: -0.055em;
+            margin: 0 0 18px;
+            max-width: 13ch;
+        }
+
+        .hero-title .tone {
+            color: var(--fg-soft);
+            font-weight: 600;
+        }
+
+        .hero-lead {
+            font-size: var(--step-0);
+            line-height: 1.55;
+            color: var(--fg);
+            background: rgba(246, 245, 241, 0.72);
+            border: 1px solid rgba(8, 9, 11, 0.08);
+            border-radius: 14px;
+            padding: 10px 14px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            max-width: 54ch;
+            margin: 0 0 18px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .pill-cta-dark {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 12px 20px;
+            border-radius: 9999px;
+            background: var(--fg);
+            color: var(--bg);
+            border: 1px solid var(--fg);
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 160ms var(--ease-out);
+        }
+
+        .pill-cta-dark:hover { transform: translateY(-2px); }
+
+        .pill-cta-ghost {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 18px;
+            border-radius: 9999px;
+            background: var(--surface);
+            color: var(--fg);
+            border: 1px solid var(--line-strong);
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            font-weight: 500;
+            cursor: pointer;
+            backdrop-filter: blur(12px);
+            transition: border-color 180ms ease, transform 160ms var(--ease-out);
+        }
+
+        .pill-cta-ghost:hover { border-color: var(--fg); transform: translateY(-1px); }
+
+        /* Front Page Top Skills Strip (Compact, Crisp, Above the Fold) */
+        .hero-skills-row {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            max-width: 780px;
+        }
+
+        .hero-skill-chip {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 10px 13px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-skill-chip strong {
+            display: block;
+            font-size: 0.81rem;
+            font-weight: 700;
+            margin-bottom: 2px;
+        }
+
+        .hero-skill-chip span {
+            display: block;
+            font-size: 0.74rem;
+            color: var(--fg-soft);
+            line-height: 1.35;
+        }
+
+        /* Hero Right Badge (Global Travel & Premium Only) */
+        .hero-vetted {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 16px 18px;
+            width: 256px;
+            backdrop-filter: blur(14px);
+        }
+
+        .hero-vetted-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .hero-vetted-head img {
+            width: 40px;
+            height: 40px;
+            border-radius: 999px;
+            background: #fff;
+            border: 1px solid var(--gold);
+            padding: 2px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        .hero-vetted-head strong {
+            display: block;
+            font-size: 0.82rem;
+        }
+
+        .hero-vetted-head span {
+            display: block;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            color: var(--blue);
+        }
+
+        .hero-vetted-lines {
+            border-top: 1px solid var(--line);
+            padding-top: 10px;
+            font-family: var(--font-mono);
+            font-size: 0.73rem;
+            color: var(--fg-soft);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .hero-bottom {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 20px;
+            align-items: end;
+            border-top: 1px solid var(--line);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .hero-anchors {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--fg-soft);
+        }
+
+        .hero-anchors a:hover { color: var(--fg); }
+
+        .hero-meta-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            font-size: 0.82rem;
+        }
+
+        .hero-meta-grid small {
+            display: block;
+            font-family: var(--font-mono);
+            font-size: 0.69rem;
+            color: var(--fg-faint);
+        }
+
+        .scroll-cue {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 7px;
+            font-family: var(--font-mono);
+            font-size: 0.69rem;
+            color: var(--fg-faint);
+        }
+
+        .scroll-cue__line {
+            width: 1px;
+            height: 34px;
+            background: var(--line-strong);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .scroll-cue__line::after {
+            content: '';
+            position: absolute;
+            top: -100%;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--blue);
+            animation: scrollLine 1.9s var(--ease-out) infinite;
+        }
+
+        @keyframes scrollLine {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(200%); }
+        }
+
+        @media (max-width: 920px) {
+            .hero-top { grid-template-columns: 1fr; }
+            .hero-skills-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .hero-vetted { width: 100%; max-width: 360px; }
+            .hero-bottom { grid-template-columns: 1fr; }
+            .scroll-cue { display: none; }
+        }
+
+        .matrix-row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        @media (max-width: 720px) {
+            #spec-toggle-btn,
+            #sound-label { display: none; }
+        }
+
+        @media (max-width: 540px) {
+            .hero-skills-row { grid-template-columns: 1fr; }
+            .matrix-row-2 { grid-template-columns: 1fr; }
+        }
+
+        /* ==========================================================================
+           KRUPOWIES FLOATING .beat-card WITH BLURRED .mist HALO
+           ========================================================================== */
+        .beat-row {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+            align-items: center;
+            min-height: 76svh;
+        }
+
+        .beat-card {
+            position: relative;
+            padding: clamp(24px, 3vw, 36px);
+            border-radius: 20px;
+            transform: translate3d(calc(var(--px, 0) * -10px), calc(var(--py, 0) * 7px), 0);
+            transition: transform 240ms var(--ease-out);
+        }
+
+        /* Mist Halo Pill Behind Floating Copy (No Hard Boxy Cage) */
+        .beat-card::before {
+            content: '';
+            position: absolute;
+            inset: -1.3rem -1.8rem;
+            border-radius: 3.2rem;
+            background: var(--mist);
+            filter: blur(26px);
+            z-index: -1;
+            pointer-events: none;
+            transition: background-color var(--theme-time) var(--ease-theme);
+        }
+
+        @media (min-width: 961px) {
+            .beat--left { grid-column: 1 / 6; }
+            .beat--right { grid-column: 8 / 13; }
+            .beat--narrow-left { grid-column: 1 / 5; }
+            .beat--narrow-right { grid-column: 9 / 13; }
+        }
+        @media (max-width: 960px) {
+            .beat--narrow-left,
+            .beat--narrow-right {
+                grid-column: 1 / 13;
+                background: var(--surface);
+                border: 1px solid var(--line);
+            }
+        }
+
+        /* Transparent spacer column so the 3D Catwalk + 3D Billboards show cleanly! */
+        @media (max-width: 960px) {
+            .beat-row { min-height: auto; padding-bottom: 24px; }
+            .beat--left,
+            .beat--right,
+            .beat--wide-left,
+            .beat--wide-right {
+                grid-column: 1 / 13;
+                background: var(--surface);
+                border: 1px solid var(--line);
+            }
+        }
+
+        .beat-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.76rem;
+            color: var(--blue);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .beat-title {
+            font-size: var(--step-3);
+            font-weight: 800;
+            line-height: 1.03;
+            letter-spacing: -0.045em;
+            margin: 0 0 16px;
+        }
+
+        .beat-title .tone {
+            color: var(--fg-soft);
+            font-weight: 600;
+        }
+
+        .beat-copy {
+            font-size: var(--step-0);
+            color: var(--fg-soft);
+            line-height: 1.62;
+            margin: 0 0 16px;
+            max-width: 54ch;
+        }
+
+        .kpi-row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px 22px;
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            padding: 16px 0;
+            margin: 18px 0;
+        }
+
+        .kpi-row strong {
+            display: block;
+            font-size: clamp(1.25rem, 1.8vw, 1.65rem);
+            font-weight: 800;
+            font-variant-numeric: tabular-nums;
+            line-height: 1.1;
+            white-space: nowrap;
+        }
+
+        .kpi-row span {
+            display: block;
+            font-size: 0.78rem;
+            color: var(--fg-soft);
+            margin-top: 3px;
+        }
+
+        /* Mobile-only fallback thumbnail (Desktop sees the giant 3D Billboard in WebGL!) */
+        .mobile-3d-thumb {
+            display: none;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            margin-top: 14px;
+            height: 200px;
+        }
+        .mobile-3d-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media (max-width: 960px) {
+            .mobile-3d-thumb { display: block; }
+        }
+
+        /* ==========================================================================
+           03 EXPERTISE: STICKY HYBRID 3D CONSTELLATION & PROJECTED NODE PILLS
+           ========================================================================== */
+        .expertise-track {
+            min-height: 160svh;
+            position: relative;
+        }
+
+        .expertise-sticky {
+            position: sticky;
+            top: 86px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            max-width: 500px;
+        }
+
+        /* Inline Story Film Theater Player inside Chapter 02 */
+        .inline-film-box {
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--line-strong);
+            background: #08090b;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+            margin: 14px 0 16px;
+        }
+        .inline-film-box video {
+            width: 100%;
+            display: block;
+            aspect-ratio: 16 / 9;
+            background: #060709;
+        }
+
+        .discipline-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .discipline-pill {
+            padding: 9px 14px;
+            border-radius: 9999px;
+            border: 1px solid var(--line-strong);
+            background: var(--surface);
+            color: var(--fg);
+            font-family: var(--font-sans);
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+        }
+
+        .discipline-pill.is-active {
+            background: var(--fg);
+            color: var(--bg);
+            border-color: var(--fg);
+        }
+
+        .expertise-panel {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 28px;
+            backdrop-filter: blur(16px);
+        }
+
+        .chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin: 16px 0 18px;
+        }
+
+        .mono-chip {
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid var(--line);
+            color: var(--fg-soft);
+        }
+
+        @media (max-width: 960px) {
+            .expertise-track { min-height: auto; }
+            .expertise-sticky { position: static; grid-template-columns: 1fr; }
+        }
+
+        /* ==========================================================================
+           05 SELECTED WORK (KRUPOWIES TABLE SCHEMA + 3D WORK BILLBOARDS)
+           ========================================================================== */
+        .case-meta-line {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--warm);
+            margin-bottom: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .rows-list {
+            border-top: 1px solid var(--line);
+            margin-top: 18px;
+        }
+
+        .rows-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line);
+            font-size: 0.92rem;
+        }
+
+        .rows-item small {
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            color: var(--fg-soft);
+            white-space: nowrap;
+        }
+
+        /* ==========================================================================
+           SMART SYSTEMS (1-Tap 5★ Google Review + WhatsApp/Email Matrix)
+           ========================================================================== */
+        .systems-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        @media (max-width: 920px) {
+            .systems-grid { grid-template-columns: 1fr; }
+        }
+
+        .system-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: clamp(22px, 3vw, 32px);
+            backdrop-filter: blur(16px);
+        }
+
+        .focus-segmented {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+            margin: 16px 0 18px;
+        }
+
+        .focus-option { position: relative; }
+        .focus-option input { position: absolute; opacity: 0; pointer-events: none; }
+        .focus-option label {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            border: 1px solid var(--line);
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--fg-soft);
+            cursor: pointer;
+        }
+        .focus-option input:checked + label {
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.16);
+            color: var(--fg);
+        }
+
+        .btn-gold-tap {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            background: linear-gradient(135deg, #f3da7a, #d4af37, #a87b1e);
+            color: #08090b;
+            font-family: var(--font-sans);
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        .matrix-input {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 10px;
+            border: 1px solid var(--line-strong);
+            background: rgba(8, 9, 11, 0.55);
+            color: #eae9e4;
+            font-family: var(--font-sans);
+            font-size: 1rem;
+        }
+
+        html[data-theme="day"] .matrix-input {
+            background: rgba(255, 255, 255, 0.85);
+            color: #08090b;
+        }
+
+        /* ==========================================================================
+           07 TERRACE CONTACT & ENDING 3D CAT EASTER EGG BUBBLE
+           ========================================================================== */
+        .terrace-section {
+            text-align: center;
+            padding: clamp(90px, 13vh, 150px) clamp(20px, 5vw, 72px) 56px;
+            max-width: 1120px;
+            margin: 0 auto;
+        }
+
+        .terrace-title {
+            font-size: var(--step-4);
+            font-weight: 800;
+            line-height: 0.96;
+            letter-spacing: -0.055em;
+            margin: 0 0 22px;
+        }
+
+        .terrace-title .tone { color: var(--fg-soft); font-weight: 600; }
+
+        .terrace-email {
+            display: inline-block;
+            font-size: clamp(0.95rem, 3.3vw, 2.3rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            padding-bottom: 6px;
+            border-bottom: 2px solid var(--warm);
+            margin: 8px 0 22px;
+            white-space: nowrap;
+        }
+
+        .terrace-email .at { color: var(--warm); }
+
+        .terrace-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 42px;
+        }
+
+        /* Ending Cat Speech Bubble (Krupowies Dino Easter Egg Tribute) */
+        .cat-bubble {
+            max-width: 560px;
+            margin: 0 auto 44px;
+            background: #f6f5f1;
+            color: #08090b;
+            border-radius: 18px;
+            padding: 18px 22px;
+            font-size: 0.88rem;
+            line-height: 1.5;
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .cat-bubble-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .cat-bubble-btn {
+            padding: 7px 14px;
+            border-radius: 9999px;
+            background: #08090b;
+            color: #f6f5f1;
+            font-size: 0.78rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .footer-bar {
+            border-top: 1px solid var(--line);
+            padding-top: 22px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--fg-soft);
+        }
+
+        /* ==========================================================================
+           MODALS: CASE STUDY SHEET & 21s STORY FILM CINEMA PLAYER
+           ========================================================================== */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 96;
+            background: rgba(8, 9, 11, 0.78);
+            backdrop-filter: blur(12px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 220ms ease, visibility 220ms ease;
+        }
+
+        .modal-backdrop.is-open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        .modal-sheet {
+            background: var(--surface-solid);
+            color: var(--fg);
+            border: 1px solid var(--line-strong);
+            border-radius: 22px;
+            max-width: 780px;
+            width: 100%;
+            max-height: 88vh;
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            padding: 28px;
+        }
+
+        .modal-sheet img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 14px;
+            margin: 16px 0;
+        }
+
+        /* Masked Staggered Line Reveals (Never clips descenders mid-scroll) */
+        .rise {
+            display: block;
+            overflow: visible;
+        }
+        html.js-ready .rise > span {
+            display: block;
+            opacity: 0;
+            transform: translateY(14px);
+            transition: opacity 0.45s var(--ease-out), transform 0.55s var(--ease-out);
+            transition-delay: calc(var(--i, 0) * 60ms);
+        }
+        html.js-ready .is-in .rise > span,
+        html.js-ready .rise.is-in > span { opacity: 1; transform: translateY(0); }
+
+        html.js-ready .fade-up {
+            opacity: 0;
+            transform: translateY(12px);
+            transition: opacity 0.45s var(--ease-out), transform 0.55s var(--ease-out);
+        }
+        html.js-ready .is-in .fade-up,
+        html.js-ready .fade-up.is-in { opacity: 1; transform: translateY(0); }
+
+        #luxury-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            z-index: 99;
+            padding: 12px 20px;
+            border-radius: 9999px;
+            background: #08090b;
+            border: 1px solid var(--warm);
+            color: #eae9e4;
+            font-size: 0.84rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 200ms ease, transform 220ms var(--ease-out), visibility 200ms ease;
+        }
+        #luxury-toast.show { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+
+        /* Kerago-Style Synced Audio Storytelling Dock & Bottom Caption Track */
+        #story-caption-dock {
+            position: fixed;
+            bottom: 22px;
+            left: 50%;
+            transform: translateX(-50%) translateY(18px);
+            z-index: 65;
+            width: min(680px, calc(100vw - 28px));
+            background: rgba(8, 9, 11, 0.92);
+            color: #eae9e4;
+            border: 1px solid rgba(255, 201, 138, 0.45);
+            border-radius: 18px;
+            padding: 12px 16px;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 220ms ease, transform 240ms var(--ease-out), visibility 220ms ease;
+        }
+        #story-caption-dock.is-playing {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateX(-50%) translateY(0);
+        }
+        .caption-dock__top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 6px;
+        }
+        .caption-dock__meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            color: var(--warm);
+            letter-spacing: 0.08em;
+        }
+        .eq-bars {
+            display: inline-flex;
+            align-items: flex-end;
+            gap: 2px;
+            height: 12px;
+        }
+        .eq-bars span {
+            width: 3px;
+            background: var(--warm);
+            border-radius: 2px;
+            animation: eqPulse 0.75s ease-in-out infinite alternate;
+        }
+        .eq-bars span:nth-child(2) { animation-delay: 0.2s; }
+        .eq-bars span:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes eqPulse {
+            from { height: 3px; opacity: 0.55; }
+            to { height: 12px; opacity: 1; }
+        }
+        .caption-dock__line {
+            font-size: 0.94rem;
+            font-weight: 600;
+            line-height: 1.38;
+            color: #f8f7f3;
+            margin: 0 0 8px;
+        }
+        .caption-dock__bar {
+            height: 3px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.14);
+            border-radius: 9999px;
+            overflow: hidden;
+        }
+        .caption-dock__fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--warm), #587bff);
+            transition: width 120ms linear;
+        }
+
+        /* Direct Story Contact Strip (WhatsApp / Call / Instagram / Email right inside Story & Modals) */
+        .story-direct-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0 16px;
+        }
+        .direct-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 9px 14px;
+            border-radius: 9999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            border: 1px solid var(--line-strong);
+            background: var(--surface);
+            color: var(--fg);
+            transition: transform 150ms var(--ease-out), border-color 150ms ease;
+        }
+        .direct-pill:hover { transform: translateY(-1px); }
+        .direct-pill--wa {
+            background: rgba(16, 185, 129, 0.16);
+            border-color: rgba(16, 185, 129, 0.55);
+            color: #059669;
+        }
+        html[data-theme="night"] .direct-pill--wa,
+        .modal-sheet--dark .direct-pill--wa { color: #6ee7b7; }
+        .direct-pill--ig {
+            background: rgba(217, 70, 239, 0.14);
+            border-color: rgba(217, 70, 239, 0.5);
+            color: #a21caf;
+        }
+        html[data-theme="night"] .direct-pill--ig,
+        .modal-sheet--dark .direct-pill--ig { color: #f0abfc; }
+        .direct-pill--call {
+            background: rgba(88, 123, 255, 0.14);
+            border-color: rgba(88, 123, 255, 0.5);
+            color: var(--blue);
+        }
+        html[data-theme="night"] .direct-pill--call,
+        .modal-sheet--dark .direct-pill--call { color: #93c5fd; }
+        .caption-dock__actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .caption-dock__links {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .dock-mini-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 10px;
+            border-radius: 9999px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .dock-mini-link--wa { background: #10b981; color: #04130c; }
+        .dock-mini-link--ig { background: #e879f9; color: #19051d; }
+        .dock-mini-link--call { background: #587bff; color: #ffffff; }
+
+        /* Deter casual UI scraping while keeping inputs completely editable */
+        header, main, footer { user-select: none; -webkit-user-select: none; }
+        input, textarea, select { user-select: text; -webkit-user-select: text; }
+
+        /* Active Spec Wireframe Toggle Pill */
+        .hud-btn.is-on {
+            background: var(--fg);
+            color: var(--bg);
+            border-color: var(--fg);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .rise > span, .fade-up { opacity: 1 !important; transform: none !important; transition: none !important; }
+            .beat-card { transform: none !important; }
+            .eq-bars span { animation: none !important; height: 8px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Full-Viewport 3D Corridor + Walking Cat + 3D Work Billboards -->
+    <canvas id="pavilion-canvas" aria-hidden="true"></canvas>
+
+    <!-- Top Progress Bar -->
+    <div class="nav__progress" aria-hidden="true"></div>
+
+    <!-- Floating Toast -->
+    <div id="luxury-toast" role="status" aria-live="polite">
+        <i class="fas fa-check-circle" style="color: #10b981;"></i>
+        <span id="luxury-toast-text">Unique 5★ review copied! Opening Google Reviews...</span>
+    </div>
+
+    <!-- Fixed 3-Column Pill Navigation -->
+    <header class="nav">
+        <a href="#home" class="nav__brand" data-jump="home">
+            <span class="nav__brackets">[|||]</span>
+            <img
+                src="assets/dev-logo.png"
+                alt="Syed Zeeshaan Ali"
+                data-avatar-fallback="true"
+                class="nav__logo"
+            />
+            <span class="nav__brand-name">Syed Zeeshaan Ali</span>
+        </a>
+
+        <nav class="nav__pills" aria-label="Pavilion zones">
+            <a href="#home" class="nav__pill is-active" data-nav="home"><span class="idx">01</span> Home</a>
+            <a href="#about" class="nav__pill" data-nav="about"><span class="idx">02</span> About</a>
+            <a href="#expertise" class="nav__pill" data-nav="expertise"><span class="idx">03</span> Expertise</a>
+            <a href="#experience" class="nav__pill" data-nav="experience"><span class="idx">04</span> Global</a>
+            <a href="#work" class="nav__pill" data-nav="work"><span class="idx">05</span> Work</a>
+            <a href="#contact" class="nav__pill" data-nav="contact"><span class="idx">06</span> Contact</a>
+        </nav>
+
+        <div class="nav__actions">
+            <button type="button" id="spec-toggle-btn" class="hud-btn" title="Toggle 3D engineering wireframe overlay">
+                <i class="fas fa-cubes"></i>
+                <span>Spec View</span>
+            </button>
+            <button type="button" id="sound-toggle-btn" class="hud-btn" title="Play 46s Executive Story Audio">
+                <i class="fas fa-volume-mute" id="sound-icon"></i>
+                <span id="sound-label">Story Audio</span>
+            </button>
+            <a href="#contact" class="nav__status" data-jump="contact">
+                <span class="nav__dot"></span>
+                <span>USA · UK · UAE · CA · IN</span>
+            </a>
+            <button type="button" class="nav__chapters-btn" id="chapters-open-btn" aria-expanded="false" aria-controls="chapters-drawer">
+                <span>Chapters</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Chapters Drawer (No "MENU" word) -->
+    <div id="chapters-drawer" class="chapters-drawer" aria-hidden="true">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <span style="font-family:var(--font-mono); font-size:0.84rem; color:var(--blue);">PAVILION CHAPTERS</span>
+            <button type="button" id="chapters-close-btn" class="pill-cta-ghost" style="padding:7px 14px;">Close ✕</button>
+        </div>
+        <a href="#home" class="chapters-drawer__link" data-jump="home">01 · Plaza &amp; Top Skills <span>000 m</span></a>
+        <a href="#about" class="chapters-drawer__link" data-jump="about">02 · About &amp; Approach <span>035 m</span></a>
+        <a href="#expertise" class="chapters-drawer__link" data-jump="expertise">03 · Skills Constellation <span>072 m</span></a>
+        <a href="#experience" class="chapters-drawer__link" data-jump="experience">04 · Global Travel &amp; Audits <span>105 m</span></a>
+        <a href="#work" class="chapters-drawer__link" data-jump="work">05 · Selected Work &amp; Systems <span>135 m</span></a>
+        <a href="#contact" class="chapters-drawer__link" data-jump="contact">06 · Terrace &amp; Contact <span>208 m</span></a>
+    </div>
+
+    <!-- Right-Edge Wayfinder Ruler (000 / 208 m) -->
+    <aside class="wayfinder" aria-label="Scroll distance">
+        <div class="wayfinder__zones">
+            <a href="#home" class="wayfinder__zone is-active" data-wf="home">Plaza</a>
+            <a href="#about" class="wayfinder__zone" data-wf="about">Entrance hall</a>
+            <a href="#expertise" class="wayfinder__zone" data-wf="expertise">Skills hall</a>
+            <a href="#experience" class="wayfinder__zone" data-wf="experience">Career corridor</a>
+            <a href="#work" class="wayfinder__zone" data-wf="work">Gallery</a>
+            <a href="#contact" class="wayfinder__zone" data-wf="contact">Terrace</a>
+        </div>
+        <div class="wayfinder__track">
+            <div class="wayfinder__thumb" id="wayfinder-thumb"></div>
+        </div>
+        <div class="wayfinder__meters" id="wayfinder-meters">000 / 208 m</div>
+    </aside>
+
+    <!-- ==========================================================================
+         MAIN SCROLL PAVILION (3D Cat walks ahead as you scroll 0 -> 208 m)
+         ========================================================================== -->
+    <main>
+        <!-- 01 PLAZA -->
+        <section id="home" class="hero-plaza is-in" data-section="home" data-theme-zone="day">
+            <div class="hero-top">
+                <div>
+                    <h1 class="hero-title">
+                        <span class="rise" style="--i:0"><span>Elite systems.</span></span>
+                        <span class="rise" style="--i:1"><span class="tone">Built to scale.</span></span>
+                    </h1>
+                    <p class="hero-lead fade-up">
+                        <strong>Syed Zeeshaan Ali</strong> — Founder of <strong>High-Fledged Engineering &amp; Digital Tech Solutions</strong>. A pretty website doesn’t pay bills — speed, systems, and sales do. Serving market leaders from <strong>Hyderabad &amp; Khammam</strong> to brands across the <strong>USA, UK, UAE &amp; Canada</strong>.
+                    </p>
+                    <div class="hero-actions fade-up">
+                        <button type="button" id="open-film-btn" class="pill-cta-dark">
+                            <i class="fas fa-play"></i>
+                            <span>Watch 46s Story Film</span>
+                        </button>
+                        <button type="button" id="hero-audio-btn" class="pill-cta-ghost">
+                            <i class="fas fa-headphones"></i>
+                            <span id="hero-audio-label">Play 46s Story Audio</span>
+                        </button>
+                        <a href="#work" class="pill-cta-ghost" data-jump="work">
+                            <span>Explore 3D Work</span>
+                            <i class="fas fa-arrow-down"></i>
+                        </a>
+                    </div>
+
+                    <!-- Top Skills Right on Front Page -->
+                    <div class="hero-skills-row fade-up">
+                        <div class="hero-skill-chip">
+                            <strong>Custom Counter POS</strong>
+                            <span>Software that runs counters at zero lag.</span>
+                        </div>
+                        <div class="hero-skill-chip">
+                            <strong>Zero-Lag Web Apps</strong>
+                            <span>MIT/IIT-rigor architectures built for conversion.</span>
+                        </div>
+                        <div class="hero-skill-chip">
+                            <strong>Smart QR 5★ Reviews</strong>
+                            <span>Turns walk-ins into 5-star Google ratings.</span>
+                        </div>
+                        <div class="hero-skill-chip">
+                            <strong>Revenue Meta Ads</strong>
+                            <span>Campaigns engineered to pack your store.</span>
+                        </div>
+                        <div class="hero-skill-chip">
+                            <strong>Celebrity &amp; Brand PR</strong>
+                            <span>Luxury identity &amp; global growth ops.</span>
+                        </div>
+                        <div class="hero-skill-chip">
+                            <strong>On-Site Shoots &amp; Audits</strong>
+                            <span>Worldwide travel for shoots &amp; analysis.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-vetted fade-up">
+                    <div class="hero-vetted-head">
+                        <img
+                            src="assets/dev-logo.png"
+                            alt="SZA Crest"
+                            data-avatar-fallback="true"
+                        />
+                        <div>
+                            <strong>Premium Clients Only</strong>
+                            <span>GLOBAL TRAVEL READY</span>
+                        </div>
+                    </div>
+                    <div class="hero-vetted-lines">
+                        <span>→ USA · UK · UAE · Canada · India</span>
+                        <span>→ Counter POS + Revenue Meta Ads</span>
+                        <span>→ On-site shoots &amp; floor audits</span>
+                        <span>→ Scroll for the 3D catwalk &amp; cat</span>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="hero-bottom fade-up">
+                <div class="hero-anchors">
+                    <a href="#expertise" data-jump="expertise">POS &amp; Cloud ERP</a>
+                    <a href="#work" data-jump="work">Smart Scan Engine</a>
+                    <a href="#experience" data-jump="experience">On-Site Travel</a>
+                    <a href="#systems" data-jump="systems">Live Systems</a>
+                </div>
+                <div class="hero-meta-grid">
+                    <div>
+                        <small>ROLE</small>
+                        <span>Founder &amp; Lead Engineer</span>
+                    </div>
+                    <div>
+                        <small>BASED IN</small>
+                        <span>Hyderabad &amp; Khammam · Global</span>
+                    </div>
+                </div>
+                <div class="scroll-cue" aria-hidden="true">
+                    <span>SCROLL</span>
+                    <span class="scroll-cue__line"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 STORY FILM & KEYNOTE STAGE (.beat--narrow-left beside Early 3D Projector + Stick-Man Presenter + Crowded Audience!) -->
+        <section id="about" class="pavilion-section" data-section="about" data-theme-zone="day">
+            <div class="beat-row" id="dom-keynote-row">
+                <article class="beat-card beat--narrow-left" data-reveal>
+                    <span class="beat-kicker">02 · EXECUTIVE STORY FILM</span>
+                    <h2 class="beat-title">
+                        <span class="rise" style="--i:0"><span>Speed, systems,</span></span>
+                        <span class="rise" style="--i:1"><span class="tone">and real sales.</span></span>
+                    </h2>
+                    <div class="inline-film-box">
+                        <video id="inline-story-video" src="story-film.mp4" poster="assets/keynote-stage.jpg" controls playsinline preload="none"></video>
+                    </div>
+                    <div class="story-direct-strip" aria-label="Direct story contact links">
+                        <a href="https://wa.me/919032208086" target="_blank" rel="noopener noreferrer" class="direct-pill direct-pill--wa">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp Now</span>
+                        </a>
+                        <a href="tel:+917989698613" class="direct-pill direct-pill--call">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Call +91 79896 98613</span>
+                        </a>
+                        <a href="https://www.instagram.com/syedzeeshaanali07/" target="_blank" rel="noopener noreferrer" class="direct-pill direct-pill--ig">
+                            <i class="fab fa-instagram"></i>
+                            <span>@syedzeeshaanali07</span>
+                        </a>
+                    </div>
+                    <p class="beat-copy fade-up" style="font-size:0.9rem;">
+                        Watch the 46s narrated story right here — showing our Counter POS, Meta Ads revenue stack, Smart QR 5★ reviews, and the SZA-crested keynote presenter on the open 3D stage beside you.
+                    </p>
+                    <div class="kpi-row fade-up">
+                        <div>
+                            <strong>5 Nations</strong>
+                            <span>USA, UK, UAE, Canada &amp; India</span>
+                        </div>
+                        <div>
+                            <strong>4.8× ROAS</strong>
+                            <span>Meta ads built for real revenue</span>
+                        </div>
+                        <div>
+                            <strong>&lt; 45 ms</strong>
+                            <span>Zero-lag counter POS &amp; web</span>
+                        </div>
+                        <div>
+                            <strong>5 sec</strong>
+                            <span>Walk-ins to 5★ Smart QR reviews</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 03 EXPERTISE (Skills Hall — Compact Left Column beside 3D POS/AI Billboard!) -->
+        <section id="expertise" class="pavilion-section expertise-track" data-section="expertise" data-theme-zone="day">
+            <div class="expertise-sticky" id="dom-skills-row">
+                <div class="beat-card" data-reveal>
+                    <span class="beat-kicker">03 · SKILLS HALL</span>
+                    <h2 class="beat-title">
+                        <span class="rise" style="--i:0"><span>How I deliver</span></span>
+                        <span class="rise" style="--i:1"><span class="tone">measurable speed.</span></span>
+                    </h2>
+                    <p class="beat-copy">
+                        Select a discipline to inspect the 3D constellation cluster and see how each capability saves staff hours and grows revenue.
+                    </p>
+                    <div class="discipline-pills" role="tablist" aria-label="Disciplines">
+                        <button type="button" class="discipline-pill is-active" data-exp="0">Web POS &amp; ERP</button>
+                        <button type="button" class="discipline-pill" data-exp="1">Smart Scan &amp; QR</button>
+                        <button type="button" class="discipline-pill" data-exp="2">Luxury Brand &amp; PR</button>
+                        <button type="button" class="discipline-pill" data-exp="3">On-Site Audits &amp; AI</button>
+                    </div>
+                </div>
+
+                <div class="expertise-panel" id="expertise-panel">
+                    <span class="beat-kicker" id="exp-kicker">DISCIPLINE 01 · SYSTEMS ARCHITECTURE</span>
+                    <h3 id="exp-title" style="font-size: var(--step-2); font-weight: 800; letter-spacing: -0.03em; margin: 0 0 12px;">
+                        High-Fledged Web POS &amp; Cloud ERP
+                    </h3>
+                    <p id="exp-desc" class="beat-copy" style="margin-bottom: 14px;">
+                        I replace slow legacy billing counters and manual spreadsheets with custom cloud POS platforms and real-time executive dashboards — letting multi-branch teams bill faster and spot margin leaks immediately.
+                    </p>
+                    <div class="chip-row" id="exp-chips">
+                        <span class="mono-chip">Custom Web POS</span>
+                        <span class="mono-chip">Cloud ERP</span>
+                        <span class="mono-chip">Live Branch Sync</span>
+                        <span class="mono-chip">API Automation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 GLOBAL MANDATE & TRAVEL (Alternating Left/Right beside Synced 3D Chapter Billboards) -->
+        <section id="experience" class="pavilion-section" data-section="experience" data-theme-zone="day">
+            <div class="beat-row" id="dom-global-row" style="margin-bottom: 64px;">
+                <article class="beat-card beat--narrow-left" data-reveal>
+                    <span class="beat-kicker">04 · GLOBAL REACH</span>
+                    <h2 class="beat-title">
+                        <span class="rise" style="--i:0"><span>Hyderabad &amp; Khammam.</span></span>
+                        <span class="rise" style="--i:1"><span class="tone">Global reach.</span></span>
+                    </h2>
+                    <p class="beat-copy">
+                        Operating from <strong>Hyderabad and Khammam, Telangana · India</strong>, our engineering practice serves market leaders across the <strong>US, UK, UAE, Canada &amp; India</strong>.
+                    </p>
+                    <div class="rows-list">
+                        <div class="rows-item"><strong>USA &amp; Canada</strong><small>Zero-Lag Web Apps &amp; Enterprise POS</small></div>
+                        <div class="rows-item"><strong>UK &amp; UAE</strong><small>Luxury Hospitality Shoots &amp; Meta Ads ROAS</small></div>
+                        <div class="rows-item"><strong>Hyderabad &amp; Khammam</strong><small>Foundational Tech HQ &amp; Live Deployments</small></div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="beat-row" id="dom-onsite-row">
+                <article class="beat-card beat--narrow-right" data-reveal>
+                    <span class="beat-kicker">ON-SITE ENGAGEMENT MODEL</span>
+                    <h2 class="beat-title">
+                        <span class="rise" style="--i:0"><span>Premium clients.</span></span>
+                        <span class="rise" style="--i:1"><span class="tone">Worldwide shoots &amp; audits.</span></span>
+                    </h2>
+                    <p class="beat-copy">
+                        Because software alone cannot fix a broken floor workflow, I travel directly on-site anywhere needed to direct cinema-grade shoots, shadow front-line teams, and engineer custom fixes that make work faster and clearer for everyone.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 05 SELECTED WORK GALLERY (Triggers Obsidian Night Theme Flip + 3D Textured Billboards!) -->
+        <section id="work" class="pavilion-section" data-section="work" data-theme-zone="night">
+            <div style="margin-bottom: 64px;" data-reveal>
+                <span class="beat-kicker" style="color:var(--warm);">05 · GALLERY (OBSIDIAN NIGHT)</span>
+                <h2 class="beat-title">
+                    <span class="rise" style="--i:0"><span>Selected work.</span></span>
+                    <span class="rise" style="--i:1"><span class="tone">3D exhibition &amp; real impact.</span></span>
+                </h2>
+                <p class="beat-copy">
+                    Scroll past each 3D textured work billboard standing along the catwalk — built to eliminate daily human friction and scale revenue.
+                </p>
+            </div>
+
+            <!-- Case 1: Left Card / Right 3D Billboard in Three.js -->
+            <div class="beat-row" id="dom-case-0">
+                <article class="beat-card beat--narrow-left" data-reveal>
+                    <div class="case-meta-line">
+                        <span>Lead Architect</span><span>·</span><span>Reputation Automation</span>
+                    </div>
+                    <h3 class="beat-title" style="font-size: var(--step-2);">
+                        <span class="rise" style="--i:0"><span>The Smart Scan Engine</span></span>
+                    </h3>
+                    <p class="beat-copy">
+                        1-tap Google reputation engine generating unlimited unique 5-star reviews silently in the background and opening Google directly — cutting a 3-minute chore down to 5 seconds.
+                    </p>
+                    <div class="chip-row">
+                        <span class="mono-chip">1-Tap Clipboard</span>
+                        <span class="mono-chip">600K+ Variants</span>
+                        <span class="mono-chip">Google Direct</span>
+                        <span class="mono-chip">Zero Friction</span>
+                        <span class="mono-chip">Mobile First</span>
+                    </div>
+                    <button type="button" class="pill-cta-ghost" data-case-idx="0">
+                        <span>Open case study</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="mobile-3d-thumb"><img src="assets/work-smart-qr-luxury.jpg" alt="The Smart Scan Engine" /></div>
+                </article>
+            </div>
+
+            <!-- Case 2: Right Card / Left 3D Billboard in Three.js -->
+            <div class="beat-row" id="dom-case-1">
+                <article class="beat-card beat--narrow-right" data-reveal>
+                    <div class="case-meta-line">
+                        <span>Solution Architect</span><span>·</span><span>Operations &amp; Loss Prevention</span>
+                    </div>
+                    <h3 class="beat-title" style="font-size: var(--step-2);">
+                        <span class="rise" style="--i:0"><span>Store Management Matrix</span></span>
+                    </h3>
+                    <p class="beat-copy">
+                        Confidential escalation layer for multi-unit retail, hospitals, and hotels — routing staff or billing issues straight to executive WhatsApp and email before public ratings drop.
+                    </p>
+                    <div class="chip-row">
+                        <span class="mono-chip">WhatsApp Dispatch</span>
+                        <span class="mono-chip">Priority Mail</span>
+                        <span class="mono-chip">Staff Oversight</span>
+                        <span class="mono-chip">Brand Shield</span>
+                        <span class="mono-chip">Real-Time Alerts</span>
+                    </div>
+                    <button type="button" class="pill-cta-ghost" data-case-idx="1">
+                        <span>Open case study</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="mobile-3d-thumb"><img src="assets/work-pos-counter.jpg" alt="Custom Counter POS & Store Matrix" /></div>
+                </article>
+            </div>
+
+            <!-- Case 3: Left Card / Right 3D QR Menu Billboard in Three.js -->
+            <div class="beat-row" id="dom-case-2">
+                <article class="beat-card beat--narrow-left" data-reveal>
+                    <div class="case-meta-line">
+                        <span>Full-Stack Engineer</span><span>·</span><span>Hospitality Automation</span>
+                    </div>
+                    <h3 class="beat-title" style="font-size: var(--step-2);">
+                        <span class="rise" style="--i:0"><span>Smart Scan QR Table Menu</span></span>
+                    </h3>
+                    <p class="beat-copy">
+                        Live visual table ordering synced straight to kitchen displays — eliminating misheard orders, peak-rush delays, and manual bottlenecks for guests and staff alike.
+                    </p>
+                    <div class="chip-row">
+                        <span class="mono-chip">Table QR</span>
+                        <span class="mono-chip">Kitchen Display Sync</span>
+                        <span class="mono-chip">Visual Menu</span>
+                        <span class="mono-chip">Faster Turns</span>
+                        <span class="mono-chip">Live Deployment</span>
+                    </div>
+                    <button type="button" class="pill-cta-ghost" data-case-idx="2">
+                        <span>Open case study</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="mobile-3d-thumb"><img src="assets/work-qrmenu.jpg" alt="Smart Scan QR Table Menu" /></div>
+                </article>
+            </div>
+
+            <!-- Case 4: Right Card / Left 3D Meta Ads Billboard in Three.js -->
+            <div class="beat-row" id="dom-case-3">
+                <article class="beat-card beat--narrow-right" data-reveal>
+                    <div class="case-meta-line">
+                        <span>Founder &amp; Lead Engineer</span><span>·</span><span>Enterprise POS &amp; Global Audits</span>
+                    </div>
+                    <h3 class="beat-title" style="font-size: var(--step-2);">
+                        <span class="rise" style="--i:0"><span>Custom Web POS &amp; On-Site Audits</span></span>
+                    </h3>
+                    <p class="beat-copy">
+                        Bespoke cloud POS systems paired with worldwide on-site shoots and floor diagnostics for premium clients across the USA, UAE, Canada, and India.
+                    </p>
+                    <div class="chip-row">
+                        <span class="mono-chip">Custom Web POS</span>
+                        <span class="mono-chip">Cloud ERP</span>
+                        <span class="mono-chip">On-Site Shoots</span>
+                        <span class="mono-chip">Workflow Audits</span>
+                        <span class="mono-chip">Global Travel</span>
+                    </div>
+                    <button type="button" class="pill-cta-ghost" data-case-idx="3">
+                        <span>Open case study</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <div class="mobile-3d-thumb"><img src="assets/work-meta-ads.jpg" alt="Revenue Meta Ads & Global POS" /></div>
+                </article>
+            </div>
+
+            <!-- Executive Keynote Auditorium Preview Card (Beside 3D Projector, SZA Stick-Man Presenter & Crowded Audience) -->
+            <div class="beat-row" style="margin-top: 40px;">
+                <article class="beat-card beat--narrow-left" data-reveal>
+                    <span class="beat-kicker" style="color:var(--warm);">KEYNOTE PAVILION · 184 m</span>
+                    <h3 class="beat-title" style="font-size: var(--step-2);">
+                        <span class="rise" style="--i:0"><span>Live Projector Stage</span></span>
+                    </h3>
+                    <p class="beat-copy">
+                        As you walk this 3D hall, our <strong>SZA-crested keynote presenter</strong> projects live architecture benchmarks to a crowded executive room while our 3D cat guides you up close beside every display.
+                    </p>
+                    <div class="mobile-3d-thumb"><img src="assets/keynote-stage.jpg" alt="Executive Keynote Auditorium with Projector and Crowded Audience" /></div>
+                    <div class="rows-list" style="margin-top:16px;">
+                        <div class="rows-item"><span>Revenue Meta Ads ROAS Pipeline</span><small>Traffic Ops</small></div>
+                        <div class="rows-item"><span>Autonomous Operations AI Telemetry</span><small>R&amp;D Lab</small></div>
+                        <div class="rows-item"><span>Celebrity Social &amp; PR Dominance</span><small>Brand Ops</small></div>
+                        <div class="rows-item"><span>UAE &amp; UK Luxury Hospitality Shoots</span><small>On-Site Shoot</small></div>
+                        <div class="rows-item"><span>North America Retail POS Modernization</span><small>USA · Canada</small></div>
+                        <div class="rows-item"><span>46-Second Narrated Story Film</span><small>Launch Film</small></div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Live Smart Systems Workbench (1-Tap 5★ Google Review + WhatsApp/Email Matrix) -->
+            <div id="systems" style="padding-top: 84px;" data-section="systems" data-theme-zone="night">
+                <div style="margin-bottom: 32px;" data-reveal>
+                    <span class="beat-kicker" style="color:var(--warm);">FROM THE TRENCHES · LIVE SYSTEMS</span>
+                    <h2 class="beat-title">
+                        <span class="rise" style="--i:0"><span>Test the engines</span></span>
+                        <span class="rise" style="--i:1"><span class="tone">built for daily speed.</span></span>
+                    </h2>
+                </div>
+
+                <div class="systems-grid">
+                    <!-- 1-Tap 5★ Google Review Engine (No Direct Google Page button per user annotation) -->
+                    <div class="system-card">
+                        <span class="beat-kicker" style="color:var(--warm);">UNLIMITED BACKEND ENGINE</span>
+                        <h3 style="font-size: 1.3rem; font-weight: 800; margin: 0 0 10px;">1-Tap 5★ Google Review</h3>
+                        <p class="beat-copy" style="font-size: 0.9rem;">
+                            Select your project focus and tap once. Our hidden backend crafts a brand-new 5-star review from 600,000+ combinations, copies it silently in the background, and redirects straight to Google Reviews.
+                        </p>
+
+                        <div class="focus-segmented" role="radiogroup" aria-label="Review focus area">
+                            <div class="focus-option">
+                                <input type="radio" id="rf-eng" name="review-focus" value="High-Fledged Web & POS Engineering" checked />
+                                <label for="rf-eng">Engineering &amp; POS</label>
+                            </div>
+                            <div class="focus-option">
+                                <input type="radio" id="rf-qr" name="review-focus" value="Smart Scan QR & Review Automation" />
+                                <label for="rf-qr">Smart Scan Systems</label>
+                            </div>
+                            <div class="focus-option">
+                                <input type="radio" id="rf-brand" name="review-focus" value="Global Brand Growth & On-Site Shoots" />
+                                <label for="rf-brand">Shoots &amp; Branding</label>
+                            </div>
+                            <div class="focus-option">
+                                <input type="radio" id="rf-audit" name="review-focus" value="On-Site Business Analysis & Scaling" />
+                                <label for="rf-audit">On-Site Analysis</label>
+                            </div>
+                        </div>
+
+                        <button type="button" id="btn-review-tap" class="btn-gold-tap">
+                            <span>Tap to Copy 5★ Review &amp; Open Google</span>
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+
+                        <a href="https://maps.app.goo.gl/VWVrF3AWZBtKLi5B8?g_st=aw" target="_blank" rel="noopener noreferrer" class="pill-cta-ghost" style="width:100%; justify-content:center; border-radius:12px;">
+                            <i class="fas fa-map-marker-alt" style="color:#f87171;"></i>
+                            <span>Khammam HQ Map</span>
+                        </a>
+                    </div>
+
+                    <!-- Enterprise Feedback Matrix -->
+                    <div class="system-card">
+                        <span class="beat-kicker" style="color:var(--warm);">DIRECT EXECUTIVE ROUTING</span>
+                        <h3 style="font-size: 1.3rem; font-weight: 800; margin: 0 0 10px;">Enterprise Feedback &amp; Audit Matrix</h3>
+                        <p class="beat-copy" style="font-size: 0.9rem;">
+                            Route urgent operational concerns or request an on-site shoot &amp; analysis in USA, UAE, Canada, or India. Sends directly to WhatsApp and <strong>syedzeeshaanali2007@gmail.com</strong>.
+                        </p>
+
+                        <form id="feedbackForm" style="display:flex; flex-direction:column; gap:10px;">
+                            <input type="text" id="fb-company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
+                            <div class="matrix-row-2">
+                                <input type="text" id="fb-name" placeholder="Client Name" class="matrix-input" maxlength="80" required />
+                                <input type="tel" id="fb-phone" placeholder="Phone (Optional)" class="matrix-input" maxlength="24" />
+                            </div>
+                            <select id="fb-sector" class="matrix-input" required>
+                                <option value="" disabled selected>Select Engagement or Sector...</option>
+                                <option value="Global On-Site Shoot & Analysis (USA/UK/UAE/Canada/India)">Global On-Site Shoot &amp; Analysis</option>
+                                <option value="Custom Counter POS & Zero-Lag Web Apps">Custom Counter POS &amp; Web Apps</option>
+                                <option value="Revenue Meta Ads & Store Footfall">Revenue Meta Ads &amp; Footfall</option>
+                                <option value="Hotel & Hospitality Management">Hotel &amp; Hospitality Management</option>
+                                <option value="Hospital Administration">Hospital Administration</option>
+                            </select>
+                            <textarea id="fb-report" placeholder="Describe your location, scope, or operational concern..." class="matrix-input" style="height:98px; resize:none;" maxlength="900" required></textarea>
+                            <button type="submit" id="fb-submit-btn" class="pill-cta-dark" style="width:100%; justify-content:center; border-radius:12px;">
+                                <span>Route to WhatsApp &amp; Email</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 TERRACE & CONTACT (208 / 208 m) -->
+        <footer id="contact" class="terrace-section" data-section="contact" data-theme-zone="night">
+            <span class="beat-kicker" style="color:var(--warm);">06 · TERRACE · 208 / 208 m</span>
+            <h2 class="terrace-title" data-reveal>
+                <span class="rise" style="--i:0"><span>Ready to build</span></span>
+                <span class="rise" style="--i:1"><span class="tone">something great?</span></span>
+            </h2>
+            <p class="beat-copy" style="margin: 0 auto 12px; text-align:center;">
+                Premium clients across <strong>USA, UAE, Canada &amp; India</strong> — ready to travel anywhere needed for shoots and operational analysis.
+            </p>
+
+            <!-- Tapping opens mail app directly (No Copy Email button per user request) -->
+            <a href="mailto:syedzeeshaanali2007@gmail.com" class="terrace-email" title="Email Syed Zeeshaan Ali directly">
+                syedzeeshaanali2007<span class="at">@</span>gmail.com
+            </a>
+
+            <div class="terrace-pills">
+                <a href="tel:+917989698613" class="pill-cta-ghost"><i class="fas fa-phone-alt"></i> +91 79896 98613</a>
+                <a href="https://wa.me/919032208086" target="_blank" rel="noopener noreferrer" class="pill-cta-ghost"><i class="fab fa-whatsapp"></i> WhatsApp HQ</a>
+                <a href="https://www.instagram.com/syedzeeshaanali07/" target="_blank" rel="noopener noreferrer" class="pill-cta-ghost"><i class="fab fa-instagram"></i> @syedzeeshaanali07</a>
+                <button type="button" id="terrace-film-btn" class="pill-cta-ghost"><i class="fas fa-play"></i> Watch 46s Story Film</button>
+            </div>
+
+            <!-- Ending 3D Cat Speech Bubble (Krupowies Mascot Tribute) -->
+            <div class="cat-bubble">
+                <span><strong>Pavilion Cat · 208 m:</strong> "Glad you walked the entire catwalk. Need an engineer who can fly on-site for a shoot, fix POS/staff friction, or scale your brand?"</span>
+                <div class="cat-bubble-actions">
+                    <a href="mailto:syedzeeshaanali2007@gmail.com?subject=On-Site%20Shoot%20%26%20Systems%20Consultation" class="cat-bubble-btn">
+                        Claim Consultation by Email →
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bar">
+                <span>KHAMMAM, TELANGANA · INDIA · GLOBAL TRAVEL READY</span>
+                <span>© 2026 SYED ZEESHAAN ALI</span>
+                <a href="#home" data-jump="home" style="color:var(--warm);">BACK TO TOP ↑</a>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Case Study Detail Modal -->
+    <div id="case-modal" class="modal-backdrop" aria-hidden="true">
+        <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="cm-title">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+                <span id="cm-kicker" style="font-family:var(--font-mono); font-size:0.76rem; color:var(--blue);">CASE STUDY</span>
+                <button type="button" id="case-close-btn" class="pill-cta-ghost" style="padding:6px 14px;">Close ✕</button>
+            </div>
+            <h3 id="cm-title" style="font-size: var(--step-2); font-weight:800; margin:10px 0 8px;"></h3>
+            <p id="cm-summary" class="beat-copy"></p>
+            <img id="cm-img" src="assets/work-smartscan.jpg" alt="" />
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:14px;">
+                <div>
+                    <small style="font-family:var(--font-mono); color:var(--blue); display:block; margin-bottom:4px;">BEFORE (THE FRICTION)</small>
+                    <p id="cm-before" style="margin:0; font-size:0.9rem;"></p>
+                </div>
+                <div>
+                    <small style="font-family:var(--font-mono); color:var(--gold); display:block; margin-bottom:4px;">HOW IT MADE LIFE EASIER</small>
+                    <p id="cm-after" style="margin:0; font-size:0.9rem;"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 46s Narrated HyperFrames Story Film Cinema Modal -->
+    <div id="film-modal" class="modal-backdrop" aria-hidden="true">
+        <div class="modal-sheet modal-sheet--dark" style="max-width: 920px; background:#08090b; color:#eae9e4;" role="dialog" aria-modal="true" aria-label="46s Executive Story Film">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+                <span style="font-family:var(--font-mono); font-size:0.78rem; color:var(--warm);">SPEED. SYSTEMS. SALES. · 46s NARRATED FILM (1080p)</span>
+                <button type="button" id="film-close-btn" class="pill-cta-ghost" style="padding:6px 14px; background:#17191d; color:#eae9e4; border-color:#eae9e433;">Close ✕</button>
+            </div>
+            <video id="modal-story-video" src="story-film.mp4" preload="none" controls playsinline style="width:100%; border-radius:14px; display:block; background:#000;"></video>
+            <div class="story-direct-strip" style="margin-top:14px; justify-content:space-between; align-items:center;">
+                <span style="font-family:var(--font-mono); font-size:0.74rem; color:#d4af37;">READY TO SCALE? CONNECT INSTANTLY:</span>
+                <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                    <a href="https://wa.me/919032208086" target="_blank" rel="noopener noreferrer" class="direct-pill direct-pill--wa"><i class="fab fa-whatsapp"></i> Tap WhatsApp</a>
+                    <a href="tel:+917989698613" class="direct-pill direct-pill--call"><i class="fas fa-phone-alt"></i> +91 79896 98613</a>
+                    <a href="https://www.instagram.com/syedzeeshaanali07/" target="_blank" rel="noopener noreferrer" class="direct-pill direct-pill--ig"><i class="fab fa-instagram"></i> @syedzeeshaanali07</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kerago-Style Synced 46s Story Audio Player & Live Caption Dock -->
+    <audio id="story-vo-player" src="assets/story-audio.mp3" preload="none"></audio>
+    <div id="story-caption-dock" aria-live="polite" aria-label="Story narration captions">
+        <div class="caption-dock__top">
+            <div class="caption-dock__meta">
+                <div class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span>PROJECTOR SYNC · <span id="story-timecode">00:00 / 00:46</span></span>
+            </div>
+            <button type="button" id="caption-stop-btn" style="background:transparent;border:1px solid rgba(255,255,255,0.22);color:#eae9e4;border-radius:999px;padding:2px 10px;font-size:0.72rem;cursor:pointer;">Pause ✕</button>
+        </div>
+        <p class="caption-dock__line" id="caption-live-text">Let’s be honest. A pretty website doesn’t pay your bills.</p>
+        <div class="caption-dock__bar"><div class="caption-dock__fill" id="caption-progress-fill"></div></div>
+        <div class="caption-dock__actions">
+            <span style="font-family:var(--font-mono);font-size:0.68rem;color:#a8adb7;">CONNECT DIRECTLY:</span>
+            <div class="caption-dock__links">
+                <a href="https://wa.me/919032208086" target="_blank" rel="noopener noreferrer" class="dock-mini-link dock-mini-link--wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://www.instagram.com/syedzeeshaanali07/" target="_blank" rel="noopener noreferrer" class="dock-mini-link dock-mini-link--ig"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="tel:+917989698613" class="dock-mini-link dock-mini-link--call"><i class="fas fa-phone-alt"></i> Call</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         JAVASCRIPT ENGINES:
+         1. Web Audio Generative Sound Engine ("Sound off / on")
+         2. Unlimited 1-Tap 5★ Google Review Engine + WhatsApp/Email Matrix
+         3. Interactive Expertise & Case Study Modals
+         4. Three.js Krupowies Pavilion:
+            - 208m Z-Axis Camera Glide & Reflective Floor Titles
+            - Articulated 3D Walking Cat Mascot ("3D scroll cat walks")
+            - 3D Textured Work Billboards & Stacked Exhibition Plates
+            - Daylight (#eae9e4) <-> Obsidian Night (#08090b) Crossfade
+         ========================================================================== -->
+    <script>
+        'use strict';
+        (() => {
+        document.documentElement.classList.add("js-ready");
+
+        // Zero-tolerance external navigation guard (Strict HTTPS + WhatsApp/Google/IG allowlist)
+        const ALLOWED_HOSTS = new Set(["g.page", "wa.me", "www.instagram.com", "maps.app.goo.gl"]);
+        function safeOpenExternal(rawUrl) {
+            try {
+                const u = new URL(rawUrl, window.location.origin);
+                if (u.protocol === "https:" && ALLOWED_HOSTS.has(u.hostname)) {
+                    const win = window.open(u.toString(), "_blank", "noopener,noreferrer");
+                    if (!win) window.location.href = u.toString();
+                }
+            } catch (_) {}
+        }
+
+        // Deter casual right-click source scraping while keeping inputs/forms normal
+        document.addEventListener("contextmenu", (e) => {
+            const tag = e.target && e.target.tagName;
+            if (tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT") {
+                e.preventDefault();
+            }
+        });
+
+        // Attach safe avatar fallbacks without inline onerror
+        document.querySelectorAll('img[data-avatar-fallback="true"]').forEach((img) => {
+            img.addEventListener("error", () => {
+                if (img.dataset.fallbackDone) return;
+                img.dataset.fallbackDone = "1";
+                img.src = "https://ui-avatars.com/api/?name=SZA&background=08090b&color=d4af37&bold=true";
+            });
+        });
+
+        /* 1. SOUND ENGINE — 46s EXECUTIVE STORY NARRATION + LIVE CAPTION TRACK + AMBIENT FALLBACK */
+        const STORY_CAPTIONS = [
+            { s: 0.0, e: 1.22, t: "Let’s be honest." },
+            { s: 1.22, e: 3.95, t: "A pretty website doesn’t pay your bills." },
+            { s: 3.95, e: 7.50, t: "Speed, systems, and sales do." },
+            { s: 7.50, e: 10.25, t: "I’m Syed Zeeshaan Ali," },
+            { s: 10.25, e: 14.25, t: "founder of High-Fledged Engineering & Digital Tech Solutions." },
+            { s: 14.25, e: 16.15, t: "I don’t just design pages." },
+            { s: 16.15, e: 19.04, t: "I engineer the software that runs your counter," },
+            { s: 19.04, e: 21.48, t: "and the ads that pack your store." },
+            { s: 21.48, e: 25.08, t: "Custom POS, zero-lag web apps," },
+            { s: 25.08, e: 29.22, t: "smart QR systems that turn walk-ins into five-star reviews," },
+            { s: 29.22, e: 33.58, t: "and Meta ads built for real revenue, not empty likes." },
+            { s: 33.58, e: 38.88, t: "From market leaders in Hyderabad and Khammam," },
+            { s: 38.88, e: 40.98, t: "to brands across the US, UK, UAE, and Canada." },
+            { s: 40.98, e: 43.76, t: "If you’re done experimenting and ready to scale," },
+            { s: 43.76, e: 45.36, t: "tap WhatsApp below." },
+            { s: 45.36, e: 48.00, t: "Let’s get to work." }
+        ];
+
+        const SoundEngine = (() => {
+            let isOn = false;
+            const audioEl = document.getElementById("story-vo-player");
+            const dock = document.getElementById("story-caption-dock");
+            const liveLine = document.getElementById("caption-live-text");
+            const fill = document.getElementById("caption-progress-fill");
+            const tc = document.getElementById("story-timecode");
+
+            function syncUI() {
+                const icon = document.getElementById("sound-icon");
+                const lbl = document.getElementById("sound-label");
+                const btn = document.getElementById("sound-toggle-btn");
+                const heroLbl = document.getElementById("hero-audio-label");
+                if (icon) icon.className = isOn ? "fas fa-volume-up" : "fas fa-volume-mute";
+                if (lbl) lbl.textContent = isOn ? "Story Playing" : "Story Audio";
+                if (heroLbl) heroLbl.textContent = isOn ? "Pause Story Audio" : "Play 46s Story Audio";
+                if (btn) btn.classList.toggle("is-on", isOn);
+                if (dock) dock.classList.toggle("is-playing", isOn);
+            }
+
+            function getBeatIndex(sec) {
+                if (sec < 7.5) return 0;
+                if (sec < 14.1) return 1;
+                if (sec < 21.3) return 2;
+                if (sec < 33.4) return 3;
+                if (sec < 40.8) return 4;
+                return 5;
+            }
+
+            if (audioEl) {
+                audioEl.addEventListener("timeupdate", () => {
+                    const cur = audioEl.currentTime || 0;
+                    const dur = audioEl.duration && isFinite(audioEl.duration) ? audioEl.duration : 46.5;
+                    const pct = Math.min(100, (cur / dur) * 100);
+                    if (fill) fill.style.width = `${pct.toFixed(1)}%`;
+                    if (tc) {
+                        const m = String(Math.floor(cur / 60)).padStart(2, "0");
+                        const s = String(Math.floor(cur % 60)).padStart(2, "0");
+                        const dm = String(Math.floor(dur / 60)).padStart(2, "0");
+                        const ds = String(Math.floor(dur % 60)).padStart(2, "0");
+                        tc.textContent = `${m}:${s} / ${dm}:${ds}`;
+                    }
+                    const cap = STORY_CAPTIONS.find((c) => cur >= c.s && cur < c.e);
+                    if (cap && liveLine && liveLine.textContent !== cap.t) {
+                        liveLine.textContent = cap.t;
+                    }
+                });
+                audioEl.addEventListener("ended", () => {
+                    isOn = false;
+                    syncUI();
+                });
+            }
+
+            function start() {
+                if (!audioEl) return false;
+                if (audioEl.currentTime >= (audioEl.duration || 46.5) - 0.3) audioEl.currentTime = 0;
+                audioEl.play().then(() => {
+                    isOn = true;
+                    syncUI();
+                }).catch(() => {
+                    isOn = false;
+                    syncUI();
+                });
+                isOn = true;
+                syncUI();
+                return true;
+            }
+            function stop() {
+                if (audioEl) audioEl.pause();
+                isOn = false;
+                syncUI();
+                return false;
+            }
+            function toggle() { return isOn ? stop() : start(); }
+            function shiftMood() {}
+            function getAudioState() {
+                const cur = audioEl ? (audioEl.currentTime || 0) : 0;
+                return { active: isOn, currentTime: cur, beatIdx: getBeatIndex(cur) };
+            }
+            return { toggle, start, stop, shiftMood, isActive: () => isOn, getAudioState };
+        })();
+
+        /* 2. UNLIMITED 1-TAP 5★ GOOGLE REVIEW ENGINE */
+        const PORTFOLIO_GOOGLE_REVIEW_URL = "https://g.page/r/CUkqqszymeVcEBM/review";
+        const OFFICE_EMAIL = "syedzeeshaanali2007@gmail.com";
+        const sessionSeenReviews = new Set();
+        let toastTimer = null;
+
+        function showLuxuryToast(message) {
+            const toast = document.getElementById("luxury-toast");
+            const textEl = document.getElementById("luxury-toast-text");
+            if (!toast || !textEl) return;
+            textEl.textContent = message;
+            toast.classList.add("show");
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove("show"), 3400);
+        }
+
+        function generateUnlimitedReview(focusArea) {
+            const openers = [
+                "Phenomenal experience partnering with Syed Zeeshaan Ali!",
+                "Easily one of the sharpest engineering and digital growth studios — Khammam to global scale!",
+                "Five stars without hesitation for High-Fledged Engineering & Digital Tech Solutions!",
+                "True IIT and IIM grade discipline, velocity, and architectural polish from day one!",
+                "Mind-blowing digital craftsmanship and effortless communication with Syed Zeeshaan Ali!",
+                "Outstanding technical execution, luxury design taste, and rock-solid performance!",
+                "Working with Syed Zeeshaan Ali completely elevated our entire customer experience!",
+                "Rare to find a founder-developer who pairs deep software engineering with sharp business instincts!",
+                "Top-tier digital systems built fast, clean, and ready for serious international scale!",
+                "World-class software, automation, and brand direction — 10/10 execution!",
+                "Flawless end-to-end delivery with modern visual polish and instant responsiveness!",
+                "Best investment we made in our digital infrastructure and reputation growth!"
+            ];
+            const middles = [
+                `Their ${focusArea} exceeded every benchmark we set from architecture to live launch.`,
+                `We brought them in for ${focusArea} and saw immediate, measurable improvement.`,
+                `The ${focusArea} works smoothly across both mobile and desktop with zero friction.`,
+                `Especially impressed by their ${focusArea} — sleek, intuitive, and remarkably fast.`,
+                `Their execution on ${focusArea} gave our brand an immediate competitive advantage.`,
+                `From initial audit to deployment, the ${focusArea} was handled with Fortune-500 precision.`,
+                `Our clients and team noticed the difference right away after rolling out their ${focusArea}.`,
+                `If you want reliable ${focusArea} tailored for premium brands, Syed Zeeshaan Ali delivers.`
+            ];
+            const impacts = [
+                "Their willingness to travel on-site for shoots and deep workflow analysis makes a huge difference.",
+                "Collaborating across India, USA, UAE, and Canada time zones is seamless and crystal clear.",
+                "The Smart Scan automation and digital systems saved our staff hours every single week.",
+                "Every feature is intentionally built to lift customer trust, reviews, and margins.",
+                "Smooth workflows, zero downtime, and super intuitive controls for our entire staff.",
+                "Having an on-site operational audit alongside custom tech gave us complete clarity."
+            ];
+            const closers = [
+                "Highly recommended to any premium business owner ready to scale!",
+                "Definitely our go-to tech and brand partner — 5 stars all the way!",
+                "5/5 stars — thank you Syed Zeeshaan Ali for the extraordinary work!",
+                "Unmatched dedication, elite skill, and true professionalism. Highly recommend!",
+                "Already recommended to fellow founders and hospitality owners — phenomenal service!",
+                "World-class quality delivered with speed and precision — 5 stars guaranteed!"
+            ];
+            const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+            let review = "";
+            for (let i = 0; i < 30; i++) {
+                review = Math.random() > 0.25
+                    ? `${pick(openers)} ${pick(middles)} ${pick(impacts)} ${pick(closers)}`
+                    : `${pick(openers)} ${pick(middles)} ${pick(closers)}`;
+                if (!sessionSeenReviews.has(review)) {
+                    sessionSeenReviews.add(review);
+                    if (sessionSeenReviews.size > 600) sessionSeenReviews.clear();
+                    break;
+                }
+            }
+            return review;
+        }
+
+        async function triggerInstantGoogleReview() {
+            const checked = document.querySelector('input[name="review-focus"]:checked');
+            const focus = checked ? checked.value : "High-Fledged Web & POS Engineering";
+            const note = generateUnlimitedReview(focus);
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(note);
+                } else {
+                    const ta = document.createElement("textarea");
+                    ta.value = note;
+                    ta.style.position = "fixed";
+                    ta.style.opacity = "0";
+                    document.body.appendChild(ta);
+                    ta.select();
+                    document.execCommand("copy");
+                    document.body.removeChild(ta);
+                }
+            } catch (_) {}
+            showLuxuryToast("Unique 5★ review copied in background! Opening Google Reviews...");
+            safeOpenExternal(PORTFOLIO_GOOGLE_REVIEW_URL);
+        }
+
+        /* 3. ZERO-TOLERANCE VALIDATED WHATSAPP + EMAIL MATRIX */
+        let fbCooldownUntil = 0;
+        const VALID_SECTORS = new Set([
+            "Global On-Site Shoot & Analysis (USA/UK/UAE/Canada/India)",
+            "Custom Counter POS & Zero-Lag Web Apps",
+            "Revenue Meta Ads & Store Footfall",
+            "Hotel & Hospitality Management",
+            "Hospital Administration"
+        ]);
+        function cleanTextField(val, maxLen) {
+            return String(val || "")
+                .replace(/[\u0000-\u001F\u007F<>]/g, "")
+                .replace(/\s+/g, " ")
+                .trim()
+                .slice(0, maxLen);
+        }
+
+        function routeFeedbackToWhatsApp(e) {
+            e.preventDefault();
+            const honeypot = document.getElementById("fb-company");
+            if (honeypot && honeypot.value.trim().length > 0) return;
+            const now = Date.now();
+            if (now < fbCooldownUntil) {
+                showLuxuryToast("Please wait a few seconds before sending another dispatch.");
+                return;
+            }
+            const clientName = cleanTextField(document.getElementById("fb-name").value, 80);
+            const rawPhone = cleanTextField(document.getElementById("fb-phone").value, 24).replace(/[^\d+\-\s()]/g, "");
+            const sector = cleanTextField(document.getElementById("fb-sector").value, 90);
+            const report = cleanTextField(document.getElementById("fb-report").value, 900);
+
+            if (clientName.length < 2 || !VALID_SECTORS.has(sector) || report.length < 6) {
+                showLuxuryToast("Please provide your name, valid sector, and a brief note.");
+                return;
+            }
+            fbCooldownUntil = now + 4000;
+
+            const waMsg = `*SYSTEM ALERT: EXECUTIVE MATRIX REPORT*\n\n*Client Name:* ${clientName}\n*Contact:* ${rawPhone || "Not provided"}\n*Sector:* ${sector}\n*Brief:* ${report}`;
+            safeOpenExternal(`https://wa.me/919032208086?text=${encodeURIComponent(waMsg)}`);
+            const mailUrl = `mailto:${OFFICE_EMAIL}?subject=${encodeURIComponent("EXECUTIVE MATRIX REPORT — " + sector)}&body=${encodeURIComponent(waMsg)}`;
+            const a = document.createElement("a");
+            a.href = mailUrl;
+            a.style.display = "none";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            showLuxuryToast(`Routed securely to WhatsApp & ${OFFICE_EMAIL}!`);
+            e.target.reset();
+        }
+
+        /* 4. CASE STUDY & STORY FILM MODALS */
+        const CASE_STUDIES = [
+            {
+                kicker: "CASE 01 · REPUTATION AUTOMATION",
+                title: "The Smart Scan Engine",
+                summary: "An automated 1-tap Google review generator creating unlimited natural, context-aware 5-star reviews and redirecting directly to Google Business.",
+                img: "assets/work-smart-qr-luxury.jpg",
+                before: "Happy guests wanted to support the business, but closed the review page because typing from scratch took 3 minutes.",
+                after: "One tap crafts a unique review silently in the background and opens Google immediately — turning a 3-minute chore into 5 seconds."
+            },
+            {
+                kicker: "CASE 02 · COUNTER POS & LOSS PREVENTION",
+                title: "Store Management Matrix",
+                summary: "Zero-lag Custom Counter POS paired with confidential incident escalation for multi-unit US, UK, UAE, Canada & India enterprises.",
+                img: "assets/work-pos-counter.jpg",
+                before: "Owners discovered billing mistakes or staff issues days later through public 1-star complaints with zero early alert.",
+                after: "Sub-45ms counter software + instant executive WhatsApp alerts resolve floor issues privately before ratings ever drop."
+            },
+            {
+                kicker: "CASE 03 · HOSPITALITY AUTOMATION",
+                title: "Smart Scan QR Table Menu",
+                summary: "Live table-side visual menu synced straight to kitchen display systems for high-volume hospitality venues.",
+                img: "assets/work-qrmenu.jpg",
+                before: "Diners waited during peak hours to wave down staff, causing misheard orders and slow table turns.",
+                after: "Guests scan the table QR and fire orders accurately straight to the kitchen display, removing friction for both guests and staff."
+            },
+            {
+                kicker: "CASE 04 · META ADS ROAS & GLOBAL AUDITS",
+                title: "Revenue Meta Ads & On-Site Audits",
+                summary: "Footfall-driven Meta Ad funnels paired with custom Web POS and worldwide on-site executive shoots across USA, UK, UAE, Canada & India.",
+                img: "assets/work-meta-ads.jpg",
+                before: "Agencies burned ad budgets on empty likes with zero counter attribution or multi-branch visibility.",
+                after: "Trackable 4.8x ROAS store footfall funnels + on-site operational audits anywhere in the world."
+            }
+        ];
+
+        function openCaseModal(idx) {
+            const c = CASE_STUDIES[idx];
+            if (!c) return;
+            document.getElementById("cm-kicker").textContent = c.kicker;
+            document.getElementById("cm-title").textContent = c.title;
+            document.getElementById("cm-summary").textContent = c.summary;
+            document.getElementById("cm-img").src = c.img;
+            document.getElementById("cm-img").alt = c.title;
+            document.getElementById("cm-before").textContent = c.before;
+            document.getElementById("cm-after").textContent = c.after;
+            const m = document.getElementById("case-modal");
+            m.classList.add("is-open");
+            m.setAttribute("aria-hidden", "false");
+        }
+        function closeCaseModal() {
+            const m = document.getElementById("case-modal");
+            m.classList.remove("is-open");
+            m.setAttribute("aria-hidden", "true");
+        }
+
+        function openFilmModal() {
+            SoundEngine.stop();
+            const m = document.getElementById("film-modal");
+            const v = document.getElementById("modal-story-video");
+            m.classList.add("is-open");
+            m.setAttribute("aria-hidden", "false");
+            if (v) { v.currentTime = 0; v.play().catch(() => {}); }
+        }
+        function closeFilmModal() {
+            const m = document.getElementById("film-modal");
+            const v = document.getElementById("modal-story-video");
+            m.classList.remove("is-open");
+            m.setAttribute("aria-hidden", "true");
+            if (v) v.pause();
+        }
+
+        /* 5. EXPERTISE PILLARS */
+        const EXP_PILLARS = [
+            {
+                kicker: "DISCIPLINE 01 · SYSTEMS ARCHITECTURE",
+                title: "High-Fledged Web POS & Cloud ERP",
+                desc: "I replace slow legacy billing counters and manual spreadsheets with custom cloud POS platforms and real-time executive dashboards — letting multi-branch teams bill faster and spot margin leaks immediately.",
+                chips: ["Custom Web POS", "Cloud ERP", "Live Branch Sync", "API Automation"]
+            },
+            {
+                kicker: "DISCIPLINE 02 · GROWTH AUTOMATION",
+                title: "Smart Scan QR & 1-Tap Review Engines",
+                desc: "Proprietary 1-tap Google review engines with unlimited backend comment synthesis paired with instant QR table-to-kitchen ordering — turning everyday guest visits into compounding 5-star growth.",
+                chips: ["1-Tap 5★ Reviews", "QR Table Ordering", "Private Escalation", "Zero Friction"]
+            },
+            {
+                kicker: "DISCIPLINE 03 · LUXURY BRAND & PR",
+                title: "Celebrity, Hospitality & Brand Dominance",
+                desc: "End-to-end visual identity and PR management for high-profile entrepreneurs and luxury hotels across USA, UAE, Canada, and India — including on-site direction for flagship shoots.",
+                chips: ["On-Site Shoots", "Luxury Identity", "Executive PR", "Global Campaigns"]
+            },
+            {
+                kicker: "DISCIPLINE 04 · GLOBAL AUDITS & AI",
+                title: "On-Site Business Analysis & AI Telemetry",
+                desc: "Available to travel anywhere required for qualified premium clients. I walk the floor, pinpoint staff or billing leakage, and deploy real-time anomaly monitoring before problems escalate.",
+                chips: ["Worldwide Travel", "Workflow Audits", "Loss Prevention", "AI Telemetry"]
+            }
+        ];
+
+        /* 6. THREE.JS KRUPOWIES 3D CATWALK + WALKING CAT + 3D WORK BILLBOARDS */
+        function initPavilion3D() {
+            const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            const canvas = document.getElementById("pavilion-canvas");
+
+            // UI bindings (Encapsulated — Story Narration + Projector Sync + Modals + Forms)
+            const soundBtn = document.getElementById("sound-toggle-btn");
+            const heroAudioBtn = document.getElementById("hero-audio-btn");
+            const stopCapBtn = document.getElementById("caption-stop-btn");
+            if (soundBtn) soundBtn.addEventListener("click", () => SoundEngine.toggle());
+            if (heroAudioBtn) {
+                heroAudioBtn.addEventListener("click", () => {
+                    const started = SoundEngine.toggle();
+                    if (started) {
+                        const aboutEl = document.getElementById("about");
+                        if (aboutEl) {
+                            aboutEl.scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth", block: "start" });
+                        }
+                    }
+                });
+            }
+            if (stopCapBtn) stopCapBtn.addEventListener("click", () => SoundEngine.stop());
+
+            document.querySelectorAll("[data-case-idx]").forEach((btn) => {
+                btn.addEventListener("click", () => openCaseModal(Number(btn.getAttribute("data-case-idx"))));
+            });
+            const reviewBtn = document.getElementById("btn-review-tap");
+            if (reviewBtn) reviewBtn.addEventListener("click", triggerInstantGoogleReview);
+            const fbForm = document.getElementById("feedbackForm");
+            if (fbForm) fbForm.addEventListener("submit", routeFeedbackToWhatsApp);
+            const caseClose = document.getElementById("case-close-btn");
+            if (caseClose) caseClose.addEventListener("click", closeCaseModal);
+            const filmClose = document.getElementById("film-close-btn");
+            if (filmClose) filmClose.addEventListener("click", closeFilmModal);
+            const terraceFilm = document.getElementById("terrace-film-btn");
+            if (terraceFilm) terraceFilm.addEventListener("click", openFilmModal);
+
+            // Pause audio if user starts the inline 46s story video so audio streams never clash
+            const inlineVid = document.getElementById("inline-story-video");
+            if (inlineVid) {
+                inlineVid.addEventListener("play", () => SoundEngine.stop());
+            }
+
+            const drawer = document.getElementById("chapters-drawer");
+            const openCh = document.getElementById("chapters-open-btn");
+            const closeCh = document.getElementById("chapters-close-btn");
+            const closeDrawer = () => {
+                if (!drawer) return;
+                drawer.classList.remove("is-open");
+                drawer.setAttribute("aria-hidden", "true");
+                if (openCh) openCh.setAttribute("aria-expanded", "false");
+            };
+            if (openCh && drawer) {
+                openCh.addEventListener("click", () => {
+                    drawer.classList.add("is-open");
+                    drawer.setAttribute("aria-hidden", "false");
+                    openCh.setAttribute("aria-expanded", "true");
+                });
+            }
+            if (closeCh) closeCh.addEventListener("click", closeDrawer);
+
+            const filmBtn = document.getElementById("open-film-btn");
+            if (filmBtn) filmBtn.addEventListener("click", openFilmModal);
+
+            document.getElementById("case-modal").addEventListener("click", (e) => {
+                if (e.target.id === "case-modal") closeCaseModal();
+            });
+            document.getElementById("film-modal").addEventListener("click", (e) => {
+                if (e.target.id === "film-modal") closeFilmModal();
+            });
+
+            document.querySelectorAll("[data-jump], .nav__pill, .wayfinder__zone").forEach((el) => {
+                el.addEventListener("click", (e) => {
+                    const href = el.getAttribute("href");
+                    if (!href || !href.startsWith("#")) return;
+                    const t = document.querySelector(href);
+                    if (!t) return;
+                    e.preventDefault();
+                    closeDrawer();
+                    t.scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth", block: "start" });
+                });
+            });
+
+            // Discipline switcher
+            document.querySelectorAll(".discipline-pill").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const idx = Number(btn.getAttribute("data-exp"));
+                    const d = EXP_PILLARS[idx];
+                    if (!d) return;
+                    document.querySelectorAll(".discipline-pill").forEach((b) => b.classList.toggle("is-active", b === btn));
+                    document.getElementById("exp-kicker").textContent = d.kicker;
+                    document.getElementById("exp-title").textContent = d.title;
+                    document.getElementById("exp-desc").textContent = d.desc;
+                    const chipWrap = document.getElementById("exp-chips");
+                    const nodes = d.chips.map((c) => {
+                        const s = document.createElement("span");
+                        s.className = "mono-chip";
+                        s.textContent = c;
+                        return s;
+                    });
+                    chipWrap.replaceChildren(...nodes);
+                });
+            });
+
+            // Reveals & scroll tracking
+            const revealTargets = document.querySelectorAll("[data-reveal], .fade-up");
+            if ("IntersectionObserver" in window) {
+                const obs = new IntersectionObserver((entries, o) => {
+                    entries.forEach((en) => {
+                        if (en.isIntersecting) { en.target.classList.add("is-in"); o.unobserve(en.target); }
+                    });
+                }, { threshold: 0.12 });
+                revealTargets.forEach((el) => obs.observe(el));
+            } else {
+                revealTargets.forEach((el) => el.classList.add("is-in"));
+            }
+
+            const sections = Array.from(document.querySelectorAll("[data-section]"));
+            const navPills = document.querySelectorAll(".nav__pill");
+            const wfZones = document.querySelectorAll(".wayfinder__zone");
+            const wfThumb = document.getElementById("wayfinder-thumb");
+            const wfMeters = document.getElementById("wayfinder-meters");
+
+            let scrollProgress = 0, smoothProgress = 0, pointerX = 0, pointerY = 0, currentTheme = "day";
+
+            if (!prefersReduced) {
+                window.addEventListener("pointermove", (e) => {
+                    pointerX = (e.clientX / window.innerWidth) * 2 - 1;
+                    pointerY = (e.clientY / window.innerHeight) * 2 - 1;
+                    document.documentElement.style.setProperty("--px", pointerX.toFixed(3));
+                    document.documentElement.style.setProperty("--py", pointerY.toFixed(3));
+                }, { passive: true });
+            }
+
+            function updateScroll() {
+                const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+                scrollProgress = Math.min(1, Math.max(0, window.scrollY / max));
+                document.documentElement.style.setProperty("--progress", scrollProgress.toFixed(4));
+
+                const m = Math.round(scrollProgress * 208);
+                if (wfMeters) wfMeters.textContent = `${String(m).padStart(3, "0")} / 208 m`;
+                if (wfThumb) wfThumb.style.transform = `translateY(${scrollProgress * 188}px)`;
+
+                const triggerY = window.innerHeight * 0.48;
+                let active = sections[0];
+                for (const s of sections) {
+                    if (s.getBoundingClientRect().top <= triggerY) active = s;
+                }
+                if (active) {
+                    const id = active.getAttribute("data-section");
+                    const zoneTheme = active.getAttribute("data-theme-zone") || "day";
+                    if (zoneTheme !== currentTheme) {
+                        currentTheme = zoneTheme;
+                        document.documentElement.setAttribute("data-theme", zoneTheme);
+                        SoundEngine.shiftMood(zoneTheme);
+                    }
+                    const navTarget = id === "systems" ? "work" : id;
+                    navPills.forEach((p) => p.classList.toggle("is-active", p.getAttribute("data-nav") === navTarget));
+                    wfZones.forEach((z) => z.classList.toggle("is-active", z.getAttribute("data-wf") === navTarget));
+                }
+
+                revealTargets.forEach((el) => {
+                    if (!el.classList.contains("is-in") && el.getBoundingClientRect().top < window.innerHeight * 1.15) {
+                        el.classList.add("is-in");
+                    }
+                });
+            }
+
+            window.addEventListener("scroll", updateScroll, { passive: true });
+            window.addEventListener("resize", updateScroll, { passive: true });
+            updateScroll();
+
+            if (!canvas || typeof THREE === "undefined") return;
+            let renderer;
+            try {
+                renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: "high-performance" });
+            } catch (_) { return; }
+
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+            renderer.setSize(window.innerWidth, window.innerHeight);
+
+            const scene = new THREE.Scene();
+            const dayBg = new THREE.Color(0xeae9e4);
+            const nightBg = new THREE.Color(0x08090b);
+            scene.background = dayBg.clone();
+            scene.fog = new THREE.FogExp2(0xeae9e4, 0.022);
+
+            const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 180);
+            camera.position.set(0, 2.3, 12);
+
+            // Lighting
+            scene.add(new THREE.AmbientLight(0xffffff, 0.72));
+            const keyLight = new THREE.DirectionalLight(0xfff5e4, 0.8);
+            keyLight.position.set(8, 16, 12);
+            scene.add(keyLight);
+
+            // Reflective Runway Floor & Subtle Architectural Grid
+            const floorGeo = new THREE.PlaneGeometry(36, 260);
+            const floorMat = new THREE.MeshStandardMaterial({ color: 0xe2e1dc, roughness: 0.35, metalness: 0.08 });
+            const floor = new THREE.Mesh(floorGeo, floorMat);
+            floor.rotation.x = -Math.PI / 2;
+            floor.position.set(0, 0, -104);
+            scene.add(floor);
+
+            const grid = new THREE.GridHelper(260, 65, 0x587bff, 0x8a8f99);
+            grid.position.set(0, 0.01, -104);
+            grid.material.opacity = 0.13;
+            grid.material.transparent = true;
+            scene.add(grid);
+
+            // Floor-Painted Architectural Labels (Krupowies Signature)
+            function addFloorLabel(text, zPos) {
+                const c = document.createElement("canvas");
+                c.width = 1024;
+                c.height = 256;
+                const ctx = c.getContext("2d");
+                ctx.clearRect(0, 0, 1024, 256);
+                ctx.fillStyle = "rgba(88, 123, 255, 0.28)";
+                ctx.font = "800 132px 'Sora', sans-serif";
+                ctx.textAlign = "center";
+                ctx.textBaseline = "middle";
+                ctx.fillText(text, 512, 128);
+                const tex = new THREE.CanvasTexture(c);
+                const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false });
+                const mesh = new THREE.Mesh(new THREE.PlaneGeometry(8.5, 2.1), mat);
+                mesh.rotation.x = -Math.PI / 2;
+                mesh.position.set(0, 0.025, zPos);
+                scene.add(mesh);
+            }
+            addFloorLabel("ABOUT", -30);
+            addFloorLabel("EXPERTISE", -66);
+            addFloorLabel("GLOBAL", -102);
+            addFloorLabel("WORK", -132);
+            addFloorLabel("SYSTEMS", -174);
+            addFloorLabel("CONTACT", -202);
+
+            // Dramatic Krupowies Atmospheric Cloud Sky Backdrop + Giant 3D "SYED [ ] ALI" Monoliths
+            const skyCanvas = document.createElement("canvas");
+            skyCanvas.width = 512;
+            skyCanvas.height = 256;
+            const sCtx = skyCanvas.getContext("2d");
+            const skyGrad = sCtx.createLinearGradient(0, 0, 0, 256);
+            skyGrad.addColorStop(0.0, "#434c5e");
+            skyGrad.addColorStop(0.45, "#7b8496");
+            skyGrad.addColorStop(0.82, "#c6cad4");
+            skyGrad.addColorStop(1.0, "#eae9e4");
+            sCtx.fillStyle = skyGrad;
+            sCtx.fillRect(0, 0, 512, 256);
+            // Soft painted atmospheric cloud streaks
+            sCtx.fillStyle = "rgba(255, 255, 255, 0.16)";
+            for (let c = 0; c < 14; c++) {
+                sCtx.beginPath();
+                sCtx.ellipse(40 + (c * 73) % 440, 50 + (c * 29) % 130, 120 + (c % 4) * 35, 18 + (c % 3) * 8, -0.08, 0, Math.PI * 2);
+                sCtx.fill();
+            }
+            const skyTex = new THREE.CanvasTexture(skyCanvas);
+            const skyDome = new THREE.Mesh(
+                new THREE.PlaneGeometry(180, 72),
+                new THREE.MeshBasicMaterial({ map: skyTex, transparent: true, opacity: 0.94, depthWrite: false })
+            );
+            skyDome.position.set(0, 22, -46);
+            scene.add(skyDome);
+
+            // Full Name Architectural Entrance Monoliths ("SYED ZEESHAAN [PORTAL] ALI")
+            function makeWordMonolith(word, xPos, yPos, zPos, widthWorld, heightWorld, fontPx) {
+                const wc = document.createElement("canvas");
+                wc.width = 1440;
+                wc.height = 384;
+                const wctx = wc.getContext("2d");
+                wctx.clearRect(0, 0, 1440, 384);
+                wctx.fillStyle = "#101b33";
+                wctx.font = `800 ${fontPx}px 'Sora', sans-serif`;
+                wctx.textAlign = "center";
+                wctx.textBaseline = "middle";
+                wctx.fillText(word, 720, 200);
+                wctx.strokeStyle = "rgba(255, 255, 255, 0.25)";
+                wctx.lineWidth = 4;
+                wctx.strokeText(word, 720, 200);
+                const tex = new THREE.CanvasTexture(wc);
+                const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false });
+                const m = new THREE.Mesh(new THREE.PlaneGeometry(widthWorld, heightWorld), mat);
+                m.position.set(xPos, yPos, zPos);
+                scene.add(m);
+            }
+            makeWordMonolith("SYED ZEESHAAN", -8.8, 2.05, -11.5, 13.8, 3.8, 152);
+            makeWordMonolith("ALI", 7.4, 2.05, -11.5, 9.2, 3.8, 265);
+
+            // Signature Curved Aluminum Portal [ ] + Warm Amber Inner Light Strips + Dark Corridor Fins
+            const silverRibMat = new THREE.MeshStandardMaterial({ color: 0xd6d9df, roughness: 0.28, metalness: 0.45 });
+            const amberLedMat = new THREE.MeshBasicMaterial({ color: 0xffc98a });
+            const finMat = new THREE.MeshStandardMaterial({ color: 0x0b1220, roughness: 0.6, metalness: 0.2 });
+
+            function addCurvedPortalRib(zPos, halfW, heightY, thick, withLed) {
+                // Left [ silver vertical + top/bottom returns
+                const lPost = new THREE.Mesh(new THREE.BoxGeometry(thick, heightY, thick * 1.1), silverRibMat);
+                lPost.position.set(-halfW, heightY / 2, zPos);
+                const lTop = new THREE.Mesh(new THREE.BoxGeometry(1.15, thick, thick * 1.1), silverRibMat);
+                lTop.position.set(-halfW + 0.52, heightY - thick / 2, zPos);
+                const lBot = new THREE.Mesh(new THREE.BoxGeometry(1.15, thick, thick * 1.1), silverRibMat);
+                lBot.position.set(-halfW + 0.52, thick / 2, zPos);
+
+                // Right ] silver vertical + top/bottom returns
+                const rPost = new THREE.Mesh(new THREE.BoxGeometry(thick, heightY, thick * 1.1), silverRibMat);
+                rPost.position.set(halfW, heightY / 2, zPos);
+                const rTop = new THREE.Mesh(new THREE.BoxGeometry(1.15, thick, thick * 1.1), silverRibMat);
+                rTop.position.set(halfW - 0.52, heightY - thick / 2, zPos);
+                const rBot = new THREE.Mesh(new THREE.BoxGeometry(1.15, thick, thick * 1.1), silverRibMat);
+                rBot.position.set(halfW - 0.52, thick / 2, zPos);
+
+                scene.add(lPost, lTop, lBot, rPost, rTop, rBot);
+                if (withLed) {
+                    const lStrip = new THREE.Mesh(new THREE.BoxGeometry(0.06, heightY - 0.5, 0.08), amberLedMat);
+                    lStrip.position.set(-halfW + thick * 0.52, heightY / 2, zPos);
+                    const rStrip = new THREE.Mesh(new THREE.BoxGeometry(0.06, heightY - 0.5, 0.08), amberLedMat);
+                    rStrip.position.set(halfW - thick * 0.52, heightY / 2, zPos);
+                    scene.add(lStrip, rStrip);
+                }
+            }
+
+            // Hero Focal Portal [ ] framed directly between SYED and ALI
+            addCurvedPortalRib(-4.0, 2.35, 4.35, 0.42, true);
+
+            // Entrance Hall Vertical Obsidian Fins (Matching Screenshot 2!)
+            for (let f = 0; f < 10; f++) {
+                const fin = new THREE.Mesh(new THREE.BoxGeometry(0.32, 6.2, 0.72), finMat);
+                fin.position.set(-6.4 + f * 0.35, 3.1, -18 - f * 1.8);
+                scene.add(fin);
+            }
+
+            const spineMat = new THREE.MeshBasicMaterial({ color: 0xffc98a, transparent: true, opacity: 0.28 });
+            const ceilingSpine = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.05, 210), spineMat);
+            ceilingSpine.position.set(0, 6.2, -106);
+            scene.add(ceilingSpine);
+
+            for (let i = 0; i < 20; i++) {
+                addCurvedPortalRib(-12 - i * 9.8, 6.8, 6.0, 0.34, true);
+            }
+
+            // Spec View Wireframe Toggle Button
+            const wireframeMats = [silverRibMat, finMat, floorMat];
+            const specBtn = document.getElementById("spec-toggle-btn");
+            let specMode = false;
+            if (specBtn) {
+                specBtn.addEventListener("click", () => {
+                    specMode = !specMode;
+                    wireframeMats.forEach((m) => { m.wireframe = specMode; });
+                    grid.material.opacity = specMode ? 0.55 : 0.13;
+                    specBtn.classList.toggle("is-on", specMode);
+                    showLuxuryToast(specMode ? "Spec View: WebGL geometry wireframe active" : "Spec View: Standard architectural shading restored");
+                });
+            }
+
+            // 3D Expertise Constellation Nodes (at z = -64..-78)
+            const expGroup = new THREE.Group();
+            const nodeGeo = new THREE.IcosahedronGeometry(0.28, 0);
+            const nodeMat = new THREE.MeshStandardMaterial({ color: 0x587bff, emissive: 0x223377, roughness: 0.3 });
+            const expNodes = [];
+            for (let i = 0; i < 16; i++) {
+                const m = new THREE.Mesh(nodeGeo, nodeMat);
+                const side = i % 2 === 0 ? -1 : 1;
+                m.position.set(side * (2.6 + (i % 3) * 1.3), 1.4 + (i % 4) * 0.9, -62 - i * 1.1);
+                expGroup.add(m);
+                expNodes.push(m);
+            }
+            scene.add(expGroup);
+
+            // 3D TEXTURED WORK BILLBOARDS (Crucial: Shows real 3D images of works inside the corridor!)
+            function createWorkBillboard(imagePath, title, tag, accentHex, x, z, rotY) {
+                const group = new THREE.Group();
+                const canvasTex = document.createElement("canvas");
+                canvasTex.width = 768;
+                canvasTex.height = 510;
+                const ctx = canvasTex.getContext("2d");
+
+                function paintFrame(img) {
+                    ctx.fillStyle = "#111318";
+                    ctx.fillRect(0, 0, 768, 510);
+                    if (img) {
+                        const scale = Math.max(768 / img.width, 405 / img.height);
+                        const dw = img.width * scale, dh = img.height * scale;
+                        ctx.drawImage(img, (768 - dw) / 2, (405 - dh) / 2, dw, dh);
+                    } else {
+                        ctx.fillStyle = "#1a1d24";
+                        ctx.fillRect(20, 20, 728, 372);
+                    }
+                    // Architectural footer band on the 3D billboard
+                    ctx.fillStyle = "rgba(8, 9, 11, 0.92)";
+                    ctx.fillRect(0, 392, 768, 118);
+                    ctx.fillStyle = accentHex;
+                    ctx.font = "500 18px 'DM Mono', monospace";
+                    ctx.fillText(tag, 28, 430);
+                    ctx.fillStyle = "#eae9e4";
+                    ctx.font = "800 28px 'Sora', sans-serif";
+                    ctx.fillText(title, 28, 474);
+
+                    ctx.strokeStyle = accentHex;
+                    ctx.lineWidth = 5;
+                    ctx.strokeRect(3, 3, 762, 504);
+                }
+
+                paintFrame(null);
+                const texture = new THREE.CanvasTexture(canvasTex);
+                texture.anisotropy = 4;
+
+                const img = new Image();
+                img.crossOrigin = "anonymous";
+                img.onload = () => {
+                    paintFrame(img);
+                    texture.needsUpdate = true;
+                };
+                img.src = imagePath;
+
+                const screenMat = new THREE.MeshBasicMaterial({ map: texture });
+                const screenMesh = new THREE.Mesh(new THREE.PlaneGeometry(5.9, 3.92), screenMat);
+                const backingMat = new THREE.MeshStandardMaterial({ color: 0x17191d, roughness: 0.35, metalness: 0.5 });
+                const backing = new THREE.Mesh(new THREE.BoxGeometry(6.06, 4.08, 0.16), backingMat);
+                backing.position.z = -0.09;
+
+                group.add(backing, screenMesh);
+                group.position.set(x, 2.25, z);
+                group.rotation.y = rotY;
+                scene.add(group);
+                return group;
+            }
+
+            // 3D Exhibit Billboards for EVERY Chapter (03 Skills, 04 Global, 04B On-Site, 05 Work Cases 01-04)
+            const chapterBillboards = [
+                createWorkBillboard("assets/work-pos-counter.jpg", "POS, AI & Zero-Lag Stack", "03 · SKILLS HALL", "#587bff", 2.35, -68, -0.34),
+                createWorkBillboard("assets/keynote-stage.jpg", "Hyderabad · Khammam · USA · UK", "04 · GLOBAL REACH", "#d4af37", 2.35, -100, -0.34),
+                createWorkBillboard("assets/work-brand.jpg", "On-Site Shoots & Audits", "04B · WORLDWIDE TRAVEL", "#ffc98a", -2.35, -114, 0.34)
+            ];
+
+            // Positioned cleanly opposite each .beat--narrow-left / .beat--narrow-right DOM card!
+            const workBillboards = [
+                createWorkBillboard("assets/work-smart-qr-luxury.jpg", "Smart Scan 5★ Engine · 5 sec", "CASE 01 · REPUTATION", "#ffc98a", 2.35, -126, -0.34),
+                createWorkBillboard("assets/work-pos-counter.jpg", "Custom Counter POS · <45ms", "CASE 02 · COUNTER SOFTWARE", "#587bff", -2.35, -142, 0.34),
+                createWorkBillboard("assets/work-qrmenu.jpg", "Smart QR Table -> Kitchen", "CASE 03 · QR TABLE MENU", "#34d399", 2.35, -158, -0.34),
+                createWorkBillboard("assets/work-meta-ads.jpg", "Meta Ads ROAS · 4.8x Revenue", "CASE 04 · USA · UK · UAE · CA", "#d4af37", -2.35, -168, 0.34)
+            ];
+            const allExhibits = [...chapterBillboards, ...workBillboards];
+
+            // =======================================================================
+            // 3D PROJECTOR KEYNOTE AUDITORIUM (Brought Early to Chapter 02! Not Hidden at Bottom!)
+            // =======================================================================
+            function buildKeynoteAuditorium() {
+                const stage = new THREE.Group();
+                stage.position.set(2.85, 0, -36);
+                stage.rotation.y = -0.22;
+
+                // Elevated Dark Architectural Stage Platform
+                const deck = new THREE.Mesh(
+                    new THREE.BoxGeometry(8.6, 0.34, 4.8),
+                    new THREE.MeshStandardMaterial({ color: 0x12151c, roughness: 0.45, metalness: 0.3 })
+                );
+                deck.position.set(0, 0.17, 0);
+                stage.add(deck);
+
+                // Illuminated Wide 16:9 Projection Screen with Rotating Architecture Charts & Text
+                const projCanvas = document.createElement("canvas");
+                projCanvas.width = 768;
+                projCanvas.height = 432;
+                const pCtx = projCanvas.getContext("2d");
+                function drawProjSlide(slideIdx, isAudioSynced, eqPhase) {
+                    const slides = [
+                        { tag: "01 · REALITY CHECK", h: "Speed. Systems. Sales.", m1: "Templates: 0 Revenue", m2: "Engineered: <45ms Speed", m3: "Built for Conversion" },
+                        { tag: "02 · FOUNDER KEYNOTE", h: "Syed Zeeshaan Ali", m1: "High-Fledged Engineering", m2: "MIT / IIT Architecture Rigor", m3: "5.0★ Global Trust" },
+                        { tag: "03 · COUNTER + TRAFFIC", h: "Counter Software & Ads", m1: "Zero-Leak POS Terminals", m2: "KOT Sync + WhatsApp Alert", m3: "Meta Ads Pack Your Store" },
+                        { tag: "04 · REVENUE PIPELINE", h: "POS · Web · QR 5★ · ROAS", m1: "Smart QR Review: 5 Sec", m2: "Zero-Lag Core Web Apps", m3: "Tracked Meta Ads: 4.8x ROAS" },
+                        { tag: "05 · GLOBAL EXECUTION", h: "Hyderabad to US, UK, UAE", m1: "Hyderabad & Khammam HQ", m2: "USA · UK · UAE · Canada", m3: "On-Site Shoots & Audits" },
+                        { tag: "06 · READY TO SCALE?", h: "Tap WhatsApp or IG Now", m1: "WhatsApp: +91 90322 08086", m2: "Direct Call: +91 79896 98613", m3: "@syedzeeshaanali07" }
+                    ];
+                    const s = slides[slideIdx % slides.length];
+                    pCtx.fillStyle = "#080b12";
+                    pCtx.fillRect(0, 0, 768, 432);
+                    pCtx.strokeStyle = isAudioSynced ? "#10b981" : "#d4af37";
+                    pCtx.lineWidth = 6;
+                    pCtx.strokeRect(4, 4, 760, 424);
+                    pCtx.fillStyle = isAudioSynced ? "#6ee7b7" : "#ffc98a";
+                    pCtx.font = "600 19px 'DM Mono', monospace";
+                    pCtx.fillText((isAudioSynced ? "● AUDIO SYNC ACTIVE · " : "") + s.tag, 36, 54);
+                    pCtx.fillStyle = "#ffffff";
+                    pCtx.font = "800 42px 'Sora', sans-serif";
+                    pCtx.fillText(s.h, 36, 114);
+                    const bars = [105, 165, 225, 290];
+                    bars.forEach((bh, i) => {
+                        const mod = isAudioSynced ? (0.75 + 0.35 * Math.abs(Math.sin((eqPhase || 0) * 6 + i * 1.1))) : 1;
+                        const hBar = Math.min(185, bh * 0.55 * mod);
+                        pCtx.fillStyle = i === 3 ? (isAudioSynced ? "#10b981" : "#d4af37") : "#587bff";
+                        pCtx.fillRect(42 + i * 76, 365 - hBar, 52, hBar);
+                    });
+                    pCtx.fillStyle = "#141926";
+                    pCtx.fillRect(374, 156, 356, 214);
+                    pCtx.strokeStyle = isAudioSynced ? "#10b981" : "#587bff";
+                    pCtx.lineWidth = 2;
+                    pCtx.strokeRect(374, 156, 356, 214);
+                    pCtx.fillStyle = "#e5e7eb";
+                    pCtx.font = "700 21px 'Sora', sans-serif";
+                    pCtx.fillText("1. " + s.m1, 396, 208);
+                    pCtx.fillText("2. " + s.m2, 396, 262);
+                    pCtx.fillStyle = "#d4af37";
+                    pCtx.fillText("3. " + s.m3, 396, 316);
+                }
+                drawProjSlide(0);
+                const projTex = new THREE.CanvasTexture(projCanvas);
+                const screenPlane = new THREE.Mesh(
+                    new THREE.PlaneGeometry(5.8, 3.26),
+                    new THREE.MeshBasicMaterial({ map: projTex })
+                );
+                screenPlane.position.set(0.7, 2.35, -1.6);
+                const screenFrame = new THREE.Mesh(
+                    new THREE.BoxGeometry(6.0, 3.44, 0.14),
+                    new THREE.MeshStandardMaterial({ color: 0x1f2430, roughness: 0.4, metalness: 0.5 })
+                );
+                screenFrame.position.set(0.7, 2.35, -1.69);
+                stage.add(screenFrame, screenPlane);
+
+                // Overhead Cinema Projector Unit + Volumetric Light Cone Beam onto Screen
+                const projectorBox = new THREE.Mesh(
+                    new THREE.BoxGeometry(0.65, 0.32, 0.8),
+                    new THREE.MeshStandardMaterial({ color: 0x222630, roughness: 0.35, metalness: 0.65 })
+                );
+                projectorBox.position.set(0.7, 4.45, 2.2);
+                const lens = new THREE.Mesh(
+                    new THREE.CylinderGeometry(0.11, 0.11, 0.16, 16),
+                    new THREE.MeshBasicMaterial({ color: 0xffd89e })
+                );
+                lens.rotation.x = Math.PI / 2;
+                lens.position.set(0.7, 4.42, 1.76);
+
+                const beamGeo = new THREE.ConeGeometry(2.6, 4.2, 24, 1, true);
+                const beamMat = new THREE.MeshBasicMaterial({
+                    color: 0xffd59e,
+                    transparent: true,
+                    opacity: 0.11,
+                    side: THREE.DoubleSide,
+                    depthWrite: false,
+                    blending: THREE.AdditiveBlending
+                });
+                const lightBeam = new THREE.Mesh(beamGeo, beamMat);
+                lightBeam.position.set(0.7, 3.4, 0.08);
+                lightBeam.rotation.x = Math.PI / 2 - 0.52;
+                stage.add(projectorBox, lens, lightBeam);
+
+                // Podium + Bright Stick-Man Executive Presenter Standing Unobstructed in Front of Stage!
+                const podium = new THREE.Mesh(
+                    new THREE.BoxGeometry(0.56, 1.05, 0.42),
+                    new THREE.MeshStandardMaterial({ color: 0x1b202b, roughness: 0.4, metalness: 0.45 })
+                );
+                podium.position.set(-2.2, 0.85, 0.3);
+                stage.add(podium);
+
+                const stickMan = new THREE.Group();
+                stickMan.position.set(-2.55, 0.34, 0.65);
+                const stickMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, emissive: 0x334155, roughness: 0.25, metalness: 0.45 });
+                const jointMat = new THREE.MeshStandardMaterial({ color: 0xd4af37, emissive: 0x6b500c, roughness: 0.2, metalness: 0.75 });
+
+                // Stick-Man Spine, Pelvis & 2 Straight Legs
+                const spineMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.9, 12), stickMat);
+                spineMesh.position.set(0, 1.2, 0);
+                const shoulderBar = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.62, 10), stickMat);
+                shoulderBar.rotation.z = Math.PI / 2;
+                shoulderBar.position.set(0, 1.58, 0);
+                const legL = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.04, 0.8, 10), stickMat);
+                legL.position.set(-0.14, 0.4, 0);
+                legL.rotation.z = 0.06;
+                const legR = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.04, 0.8, 10), stickMat);
+                legR.position.set(0.14, 0.4, 0);
+                legR.rotation.z = -0.06;
+                const armL = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.035, 0.64, 10), stickMat);
+                armL.position.set(-0.36, 1.28, 0.06);
+                armL.rotation.z = 0.24;
+
+                // Right Gesturing Arm + Pointer Wand Aiming at Screen
+                const armRPivot = new THREE.Group();
+                armRPivot.position.set(0.3, 1.58, 0);
+                const armR = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.035, 0.68, 10), stickMat);
+                armR.position.set(0.26, 0.16, -0.14);
+                armR.rotation.z = -1.08;
+                armR.rotation.y = 0.35;
+                const pointerWand = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.01, 0.6, 8), jointMat);
+                pointerWand.position.set(0.68, 0.36, -0.36);
+                pointerWand.rotation.z = -1.08;
+                pointerWand.rotation.y = 0.35;
+                armRPivot.add(armR, pointerWand);
+
+                // Large Official SZA Logo Crest Used as Presenter Head!
+                const headPivot = new THREE.Group();
+                headPivot.position.set(0, 2.08, 0);
+                const headDiscMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+                const logoTexLoader = new THREE.TextureLoader();
+                logoTexLoader.load("assets/dev-logo.png", (t) => {
+                    headDiscMat.map = t;
+                    headDiscMat.needsUpdate = true;
+                });
+                const headFront = new THREE.Mesh(new THREE.CircleGeometry(0.42, 32), headDiscMat);
+                headFront.position.z = 0.045;
+                const headBack = new THREE.Mesh(new THREE.CircleGeometry(0.42, 32), headDiscMat);
+                headBack.rotation.y = Math.PI;
+                headBack.position.z = -0.045;
+                const headRim = new THREE.Mesh(
+                    new THREE.CylinderGeometry(0.44, 0.44, 0.08, 32),
+                    jointMat
+                );
+                headRim.rotation.x = Math.PI / 2;
+                headPivot.add(headRim, headFront, headBack);
+
+                stickMan.add(spineMesh, shoulderBar, legL, legR, armL, armRPivot, headPivot);
+                stage.add(stickMan);
+
+                // Crowded Executive Audience (36 Seated/Standing Spectators in Tiered Rows via InstancedMesh -> 0 Lag!)
+                const seatCount = 36;
+                const torsoGeo = new THREE.CylinderGeometry(0.16, 0.2, 0.56, 10);
+                const headGeo = new THREE.SphereGeometry(0.14, 12, 10);
+                const crowdMat = new THREE.MeshStandardMaterial({ color: 0x1e2533, roughness: 0.55, metalness: 0.15 });
+                const crowdHeadMat = new THREE.MeshStandardMaterial({ color: 0x2c3547, roughness: 0.5 });
+                const crowdTorsos = new THREE.InstancedMesh(torsoGeo, crowdMat, seatCount);
+                const crowdHeads = new THREE.InstancedMesh(headGeo, crowdHeadMat, seatCount);
+                const dummy = new THREE.Object3D();
+                let idx = 0;
+                for (let row = 0; row < 3; row++) {
+                    for (let col = 0; col < 12; col++) {
+                        const ax = -4.2 + col * 0.78 + (row % 2) * 0.28;
+                        const ay = 0.35 + row * 0.34;
+                        const az = 2.6 + row * 1.15;
+                        dummy.position.set(ax, ay, az);
+                        dummy.rotation.y = Math.atan2(0 - ax, -1.6 - az) + Math.PI;
+                        dummy.updateMatrix();
+                        crowdTorsos.setMatrixAt(idx, dummy.matrix);
+                        dummy.position.set(ax, ay + 0.44, az);
+                        dummy.updateMatrix();
+                        crowdHeads.setMatrixAt(idx, dummy.matrix);
+                        idx++;
+                    }
+                }
+                stage.add(crowdTorsos, crowdHeads);
+                scene.add(stage);
+
+                return { stage, stickMan, armRPivot, headPivot, drawProjSlide, projTex, lightBeam };
+            }
+            const keynoteStage = buildKeynoteAuditorium();
+
+            // Dynamically align EVERY 3D Chapter Exhibit & the Early Keynote Stage to its DOM Scroll Midpoint!
+            function syncExhibitsToDOM() {
+                const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+                const pairs = [
+                    { elId: "dom-keynote-row", obj: keynoteStage.stage, offsetZ: -7.5 },
+                    { elId: "dom-skills-row", obj: chapterBillboards[0], offsetZ: -6.4 },
+                    { elId: "dom-global-row", obj: chapterBillboards[1], offsetZ: -6.4 },
+                    { elId: "dom-onsite-row", obj: chapterBillboards[2], offsetZ: -6.4 },
+                    { elId: "dom-case-0", obj: workBillboards[0], offsetZ: -6.4 },
+                    { elId: "dom-case-1", obj: workBillboards[1], offsetZ: -6.4 },
+                    { elId: "dom-case-2", obj: workBillboards[2], offsetZ: -6.4 },
+                    { elId: "dom-case-3", obj: workBillboards[3], offsetZ: -6.4 }
+                ];
+                pairs.forEach(({ elId, obj, offsetZ }) => {
+                    const el = document.getElementById(elId);
+                    if (!el || !obj) return;
+                    const rect = el.getBoundingClientRect();
+                    const absCenterY = window.scrollY + rect.top + Math.min(rect.height * 0.45, window.innerHeight * 0.4);
+                    const targetProg = Math.min(0.95, Math.max(0.05, (absCenterY - window.innerHeight * 0.45) / max));
+                    obj.position.z = (12 - targetProg * 208) + offsetZ;
+                });
+            }
+            window.addEventListener("load", syncExhibitsToDOM);
+            window.addEventListener("resize", syncExhibitsToDOM);
+            setTimeout(syncExhibitsToDOM, 120);
+
+            // =======================================================================
+            // LIFELIKE SCULPTED 3D TUXEDO CAT MASCOT (Smooth Organic Anatomy & Gait)
+            // =======================================================================
+            function buildCatMascot() {
+                const cat = new THREE.Group();
+                const slateFurMat = new THREE.MeshStandardMaterial({ color: 0x181d26, roughness: 0.62, metalness: 0.06 });
+                const creamChestMat = new THREE.MeshStandardMaterial({ color: 0xefede6, roughness: 0.68, metalness: 0.02 });
+                const innerEarMat = new THREE.MeshStandardMaterial({ color: 0xe6a6a6, roughness: 0.55 });
+                const noseMat = new THREE.MeshStandardMaterial({ color: 0xd98a8e, roughness: 0.35 });
+                const eyeAmberMat = new THREE.MeshPhysicalMaterial({ color: 0xffbe55, emissive: 0x6b4506, roughness: 0.12, metalness: 0.05 });
+                const pupilMat = new THREE.MeshBasicMaterial({ color: 0x050608 });
+                const collarMat = new THREE.MeshStandardMaterial({ color: 0x587bff, emissive: 0x16296b, roughness: 0.35 });
+                const goldTagMat = new THREE.MeshStandardMaterial({ color: 0xd4af37, roughness: 0.25, metalness: 0.75 });
+                const whiskerMat = new THREE.MeshBasicMaterial({ color: 0xd9dce2, transparent: true, opacity: 0.85 });
+
+                // Organic Ribcage + Spine + Haunches Group (moves slightly with breath & stride)
+                const torso = new THREE.Group();
+                torso.position.set(0, 0.58, 0);
+
+                const chest = new THREE.Mesh(new THREE.SphereGeometry(0.24, 24, 18), slateFurMat);
+                chest.scale.set(0.95, 1.04, 1.25);
+                chest.position.set(0, 0.02, -0.22);
+
+                const chestPatch = new THREE.Mesh(new THREE.SphereGeometry(0.18, 20, 16), creamChestMat);
+                chestPatch.scale.set(0.85, 0.95, 0.95);
+                chestPatch.position.set(0, -0.02, -0.34);
+
+                const midBody = new THREE.Mesh(new THREE.CylinderGeometry(0.21, 0.23, 0.58, 20), slateFurMat);
+                midBody.rotation.x = Math.PI / 2;
+                midBody.position.set(0, 0.0, 0.06);
+
+                const haunch = new THREE.Mesh(new THREE.SphereGeometry(0.25, 24, 18), slateFurMat);
+                haunch.scale.set(0.96, 1.02, 1.18);
+                haunch.position.set(0, 0.01, 0.34);
+
+                const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.18, 0.26, 18), slateFurMat);
+                neck.rotation.x = -0.35;
+                neck.position.set(0, 0.2, -0.38);
+
+                const collar = new THREE.Mesh(new THREE.TorusGeometry(0.155, 0.032, 12, 24), collarMat);
+                collar.rotation.x = Math.PI / 2 - 0.35;
+                collar.position.set(0, 0.16, -0.38);
+
+                const bell = new THREE.Mesh(new THREE.SphereGeometry(0.042, 14, 12), goldTagMat);
+                bell.position.set(0, 0.08, -0.52);
+
+                torso.add(chest, chestPatch, midBody, haunch, neck, collar, bell);
+                cat.add(torso);
+
+                // Sculpted Feline Head (Cranium, Muzzle Pads, Glossy Amber Eyes, Ears, Whiskers)
+                const head = new THREE.Group();
+                head.position.set(0, 0.96, -0.48);
+
+                const skull = new THREE.Mesh(new THREE.SphereGeometry(0.22, 26, 22), slateFurMat);
+                skull.scale.set(1.06, 0.94, 1.0);
+                head.add(skull);
+
+                // Cream Tuxedo Muzzle Cheeks + Nose + Chin
+                const cheekL = new THREE.Mesh(new THREE.SphereGeometry(0.075, 16, 14), creamChestMat);
+                cheekL.position.set(-0.055, -0.055, -0.18);
+                const cheekR = new THREE.Mesh(new THREE.SphereGeometry(0.075, 16, 14), creamChestMat);
+                cheekR.position.set(0.055, -0.055, -0.18);
+                const nose = new THREE.Mesh(new THREE.ConeGeometry(0.032, 0.04, 3), noseMat);
+                nose.rotation.x = -Math.PI / 2;
+                nose.rotation.z = Math.PI;
+                nose.position.set(0, -0.025, -0.245);
+                head.add(cheekL, cheekR, nose);
+
+                // Anatomical Triangular Ears + Inner Ear Pink
+                function makeEar(side) {
+                    const eGrp = new THREE.Group();
+                    const outer = new THREE.Mesh(new THREE.ConeGeometry(0.095, 0.21, 16), slateFurMat);
+                    const inner = new THREE.Mesh(new THREE.ConeGeometry(0.058, 0.14, 14), innerEarMat);
+                    inner.position.set(0, -0.015, -0.036);
+                    eGrp.add(outer, inner);
+                    eGrp.position.set(side * 0.14, 0.22, -0.02);
+                    eGrp.rotation.z = -side * 0.22;
+                    eGrp.rotation.x = 0.14;
+                    return eGrp;
+                }
+                const earL = makeEar(-1);
+                const earR = makeEar(1);
+                head.add(earL, earR);
+
+                // Glossy Almond Eyes with Vertical Slit Pupils & Specular Catchlights
+                function makeEye(side) {
+                    const eyeGrp = new THREE.Group();
+                    const iris = new THREE.Mesh(new THREE.SphereGeometry(0.048, 16, 14), eyeAmberMat);
+                    iris.scale.set(1.05, 0.9, 0.65);
+                    const pupil = new THREE.Mesh(new THREE.SphereGeometry(0.022, 12, 12), pupilMat);
+                    pupil.scale.set(0.55, 1.25, 0.65);
+                    pupil.position.z = -0.024;
+                    const glint = new THREE.Mesh(new THREE.SphereGeometry(0.009, 8, 8), creamChestMat);
+                    glint.position.set(side * 0.012, 0.015, -0.031);
+                    eyeGrp.add(iris, pupil, glint);
+                    eyeGrp.position.set(side * 0.095, 0.032, -0.185);
+                    eyeGrp.rotation.y = -side * 0.22;
+                    return eyeGrp;
+                }
+                head.add(makeEye(-1), makeEye(1));
+
+                // Fine Whiskers
+                for (let s of [-1, 1]) {
+                    for (let w = -1; w <= 1; w++) {
+                        const wh = new THREE.Mesh(new THREE.CylinderGeometry(0.003, 0.001, 0.26, 6), whiskerMat);
+                        wh.rotation.z = Math.PI / 2 - s * w * 0.14;
+                        wh.rotation.y = -s * 0.25;
+                        wh.position.set(s * 0.16, -0.05 + w * 0.02, -0.2);
+                        head.add(wh);
+                    }
+                }
+                cat.add(head);
+
+                // 4 Articulated 2-Joint Legs (Upper Thigh + Lower Forearm + Tuxedo Paws)
+                function makeLimb(x, y, z, isHind) {
+                    const hip = new THREE.Group();
+                    hip.position.set(x, y, z);
+
+                    const upper = new THREE.Mesh(new THREE.CylinderGeometry(isHind ? 0.092 : 0.078, 0.062, 0.28, 14), slateFurMat);
+                    upper.position.y = -0.14;
+
+                    const knee = new THREE.Group();
+                    knee.position.set(0, -0.27, 0);
+
+                    const lower = new THREE.Mesh(new THREE.CylinderGeometry(0.056, 0.048, 0.25, 14), slateFurMat);
+                    lower.position.y = -0.125;
+
+                    const paw = new THREE.Mesh(new THREE.SphereGeometry(0.064, 14, 12), creamChestMat);
+                    paw.scale.set(1.0, 0.62, 1.35);
+                    paw.position.set(0, -0.25, -0.03);
+
+                    knee.add(lower, paw);
+                    hip.add(upper, knee);
+                    cat.add(hip);
+                    return { hip, knee };
+                }
+                const legFL = makeLimb(-0.15, 0.54, -0.26, false);
+                const legFR = makeLimb(0.15, 0.54, -0.26, false);
+                const legBL = makeLimb(-0.16, 0.56, 0.34, true);
+                const legBR = makeLimb(0.16, 0.56, 0.34, true);
+
+                // Multi-Joint Flowing S-Curve Tail (5 Tapered Organic Segments)
+                const tailRoot = new THREE.Group();
+                tailRoot.position.set(0, 0.66, 0.52);
+                const tailSegs = [];
+                let parentSeg = tailRoot;
+                const radii = [0.052, 0.046, 0.04, 0.034, 0.028];
+                for (let t = 0; t < 5; t++) {
+                    const joint = new THREE.Group();
+                    if (t > 0) joint.position.set(0, 0.17, 0);
+                    const segMesh = new THREE.Mesh(
+                        new THREE.CylinderGeometry(radii[t] * 0.85, radii[t], 0.19, 12),
+                        t === 4 ? creamChestMat : slateFurMat
+                    );
+                    segMesh.position.y = 0.095;
+                    joint.add(segMesh);
+                    parentSeg.add(joint);
+                    tailSegs.push(joint);
+                    parentSeg = joint;
+                }
+                cat.add(tailRoot);
+
+                cat.userData = { torso, legFL, legFR, legBL, legBR, tailRoot, tailSegs, head, earL, earR };
+                return cat;
+            }
+
+            const catMascot = buildCatMascot();
+            catMascot.position.set(0, 0, 5);
+            scene.add(catMascot);
+
+            // Terrace Ending Amber Portal Bracket [ ] at z = -208
+            const endPortalMat = new THREE.LineBasicMaterial({ color: 0xffc98a });
+            const endPortal = new THREE.LineSegments(
+                new THREE.EdgesGeometry(new THREE.BoxGeometry(3.2, 3.6, 0.3)),
+                endPortalMat
+            );
+            endPortal.position.set(0, 1.8, -209);
+            scene.add(endPortal);
+
+            // Ambient Starfield at Terrace
+            const starPos = new Float32Array(300 * 3);
+            for (let i = 0; i < 300; i++) {
+                starPos[i * 3] = (Math.random() - 0.5) * 44;
+                starPos[i * 3 + 1] = Math.random() * 14 + 0.5;
+                starPos[i * 3 + 2] = -110 - Math.random() * 120;
+            }
+            const starGeo = new THREE.BufferGeometry();
+            starGeo.setAttribute("position", new THREE.BufferAttribute(starPos, 3));
+            const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xffc98a, size: 0.12, transparent: true, opacity: 0.65 }));
+            scene.add(stars);
+
+            window.addEventListener("resize", () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+
+            let themeBlend = 0;
+            let walkCycle = 0;
+            let prevProgress = 0;
+            const tempColor = new THREE.Color();
+            const dayFloorColor = new THREE.Color(0xe2e1dc);
+            const nightFloorColor = new THREE.Color(0x0d0f14);
+
+            function animate() {
+                requestAnimationFrame(animate);
+
+                const rate = prefersReduced ? 1 : 0.085;
+                smoothProgress += (scrollProgress - smoothProgress) * rate;
+                const velocity = Math.abs(smoothProgress - prevProgress);
+                prevProgress = smoothProgress;
+
+                // Camera glides 0 -> -196m, steering gently near each Work Billboard so Client views Image & Text clearly!
+                const camZ = 12 - smoothProgress * 208;
+                camera.position.z = camZ;
+
+                // Check proximity across ALL 8 Chapter Exhibits + Early Keynote Stage so Cat walks beside EVERY chapter & QR Menu!
+                const catZ = camZ - 5.4;
+                const targets = [keynoteStage.stage, ...allExhibits];
+                let nearestIdx = -1, minDz = 999;
+                targets.forEach((wb, idx) => {
+                    const dz = Math.abs(catZ - wb.position.z);
+                    if (dz < 7.8 && dz < minDz) { minDz = dz; nearestIdx = idx; }
+                });
+                const proximity = nearestIdx >= 0 ? Math.max(0, 1 - minDz / 7.8) : 0;
+                const boardSign = nearestIdx >= 0 ? Math.sign(targets[nearestIdx].position.x) : 0;
+
+                // Cat walks closely right beside the active Exhibit / QR Menu / Keynote Presenter!
+                const targetCatX = proximity > 0.05
+                    ? boardSign * 1.15 * proximity
+                    : Math.sin(smoothProgress * Math.PI * 3) * 0.3;
+                catMascot.position.z = catZ;
+                catMascot.position.x += (targetCatX - catMascot.position.x) * 0.1;
+
+                // Camera pans slightly toward active exhibit + cat for effortless clarity on BOTH alternating sides
+                const focusShiftX = boardSign * 0.52 * proximity;
+                camera.position.x += ((prefersReduced ? 0 : pointerX * 0.42) + focusShiftX * 0.35 - camera.position.x) * 0.07;
+                camera.position.y += ((2.15 + (prefersReduced ? 0 : -pointerY * 0.24)) - camera.position.y) * 0.07;
+                camera.lookAt(camera.position.x * 0.25 + focusShiftX * 0.72, 1.9, camZ - 10.5);
+
+                // Turn cat toward nearby billboard mid-walk, or full face-on at Terrace (208 m)
+                const endTurn = smoothProgress > 0.92 ? Math.min(1, (smoothProgress - 0.92) / 0.08) * Math.PI : -boardSign * 0.48 * proximity;
+                catMascot.rotation.y += (endTurn - catMascot.rotation.y) * 0.1;
+
+                // Animate SZA Stick-Man Presenter & Live Audio-Synchronized 3D Projector Slide
+                if (keynoteStage && !prefersReduced) {
+                    const tNow = performance.now() * 0.001;
+                    const aState = SoundEngine.getAudioState();
+                    const isAudio = aState.active;
+                    keynoteStage.armRPivot.rotation.x = Math.sin(tNow * (isAudio ? 4.2 : 2.2)) * (isAudio ? 0.34 : 0.22);
+                    keynoteStage.headPivot.rotation.y = Math.sin(tNow * (isAudio ? 1.8 : 0.9)) * 0.26;
+                    keynoteStage.lightBeam.material.opacity = (isAudio ? 0.14 : 0.095) + Math.sin(tNow * 4.5) * 0.025;
+                    amberLedMat.color.setHex(isAudio && Math.sin(tNow * 7) > 0 ? 0xffdfa8 : 0xffc98a);
+
+                    const slideStep = isAudio ? aState.beatIdx : (Math.floor(tNow / 3.8) % 6);
+                    const eqFrame = isAudio ? Math.floor(tNow * 10) : 0;
+                    const syncKey = `${slideStep}:${isAudio}:${eqFrame}`;
+                    if (syncKey !== keynoteStage._lastSyncKey) {
+                        keynoteStage._lastSyncKey = syncKey;
+                        keynoteStage.drawProjSlide(slideStep, isAudio, tNow);
+                        keynoteStage.projTex.needsUpdate = true;
+                    }
+                }
+
+                // Lifelike Feline Diagonal Stride + Articulated Hock Flex + S-Curve Tail Ripple
+                const parts = catMascot.userData;
+                if (!prefersReduced) {
+                    walkCycle += velocity * 140 + 0.022;
+                    const stride = Math.min(0.62, velocity * 95);
+                    const sFL = Math.sin(walkCycle), sFR = Math.sin(walkCycle + Math.PI);
+                    const sBL = Math.sin(walkCycle + Math.PI + 0.3), sBR = Math.sin(walkCycle + 0.3);
+
+                    parts.legFL.hip.rotation.x = sFL * stride;
+                    parts.legFL.knee.rotation.x = Math.max(0, -sFL) * stride * 0.85;
+                    parts.legFR.hip.rotation.x = sFR * stride;
+                    parts.legFR.knee.rotation.x = Math.max(0, -sFR) * stride * 0.85;
+                    parts.legBL.hip.rotation.x = sBL * stride;
+                    parts.legBL.knee.rotation.x = Math.min(0, -sBL) * stride * 0.75;
+                    parts.legBR.hip.rotation.x = sBR * stride;
+                    parts.legBR.knee.rotation.x = Math.min(0, -sBR) * stride * 0.75;
+
+                    catMascot.position.y = Math.abs(Math.sin(walkCycle * 2)) * stride * 0.065;
+                    parts.torso.rotation.z = Math.sin(walkCycle) * stride * 0.05;
+                    parts.head.rotation.y = pointerX * 0.28;
+                    parts.head.rotation.x = -pointerY * 0.12;
+                    parts.earL.rotation.z = 0.22 + Math.sin(walkCycle * 0.35) * 0.04;
+                    parts.earR.rotation.z = -0.22 - Math.cos(walkCycle * 0.35) * 0.04;
+
+                    // Multi-segment tail S-wave curl
+                    parts.tailRoot.rotation.x = 0.42 + stride * 0.25;
+                    parts.tailSegs.forEach((seg, idx) => {
+                        seg.rotation.z = Math.sin(walkCycle * 0.7 - idx * 0.65) * 0.18;
+                        seg.rotation.x = -0.18 + Math.cos(walkCycle * 0.5 - idx * 0.5) * 0.08;
+                    });
+                }
+
+                // Sky dome fades down naturally in Obsidian Night
+                if (skyDome && skyDome.material) {
+                    skyDome.material.opacity = Math.max(0, (1 - themeBlend) * 0.94);
+                }
+
+                // Subtle pointer tilt on 3D Work Billboards (facing squarely toward visitor & beside walking cat)
+                workBillboards.forEach((b, idx) => {
+                    const baseRot = idx % 2 === 0 ? -0.36 : 0.36;
+                    b.rotation.y = baseRot + pointerX * 0.05;
+                });
+
+                // Rotate 3D Expertise Constellation Nodes
+                expNodes.forEach((n, idx) => {
+                    n.rotation.y += 0.01;
+                    n.rotation.x += 0.006 * (idx % 2 === 0 ? 1 : -1);
+                });
+
+                // Daylight -> Obsidian Night Theme Crossfade
+                const targetBlend = currentTheme === "night" ? 1 : 0;
+                themeBlend += (targetBlend - themeBlend) * 0.05;
+                tempColor.copy(dayBg).lerp(nightBg, themeBlend);
+                scene.background.copy(tempColor);
+                scene.fog.color.copy(tempColor);
+                floorMat.color.copy(dayFloorColor).lerp(nightFloorColor, themeBlend);
+                spineMat.opacity = 0.16 + themeBlend * 0.68;
+                stars.material.opacity = themeBlend * 0.75;
+
+                renderer.render(scene, camera);
+            }
+            animate();
+        }
+
+        window.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") {
+                closeCaseModal();
+                closeFilmModal();
+            }
+        });
+        document.addEventListener("DOMContentLoaded", initPavilion3D);
+        })();
+    </script>
+</body>
+</html>
